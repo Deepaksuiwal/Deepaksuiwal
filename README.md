@@ -12,6 +12,8 @@ I run an AI agency that builds AI agents for businesses — agents that **reply,
 
 **Real builds, no gyaan.** I show working systems, not prompt tutorials.
 
+I also run **AIwithDPK** — an AI education platform in India. I teach people how to use AI tools and grow on Instagram, through online courses and short video lessons. The AI Mastery course is ₹149. Site: [aiwithdpk.com](https://www.aiwithdpk.com)
+
 ## What I build
 
 - 🤖 **AI agents** that reply to leads instantly — WhatsApp, Instagram, website
@@ -36,6 +38,16 @@ Startups and small businesses that can't hire a full team yet — an AI team, wh
 | **Portfolio Website** | Interactive portfolio — agent demos, before/after, services for businesses + learning track for students | [deepaksuiwal.github.io](https://deepaksuiwal.github.io) |
 
 **Now building:** demo repositories for the Reply Agent, Follow-up + Booking Agent, and a vibe-coded SaaS demo — each with setup steps and a live demo flow.
+
+## 📦 Open-source projects
+
+| Repo | What it is |
+|------|------------|
+| [dpk-assistant](https://github.com/Deepaksuiwal/dpk-assistant) | Customer-support chatbot for AIwithDPK (Gemini + knowledge base) |
+| [n8n-workflows](https://github.com/Deepaksuiwal/n8n-workflows) | My n8n automations: Telegram invites, mail digest, post-to-story |
+| [ai-prompt-library](https://github.com/Deepaksuiwal/ai-prompt-library) | The prompts I use for scripts, hooks, captions and replies |
+| [instagram-growth-toolkit](https://github.com/Deepaksuiwal/instagram-growth-toolkit) | Hook formulas, 30-day calendar, caption + hashtag system |
+| [ai-tools-for-creators](https://github.com/Deepaksuiwal/ai-tools-for-creators) | AI tools I actually use, with real free/paid notes |
 
 ## 🛠️ Tools I work with
 
@@ -63,7 +75,7 @@ Startups and small businesses that can't hire a full team yet — an AI team, wh
 
 ## Connect with me
 
-- 📸 Instagram: [@deepaksuiwal](https://instagram.com/deepaksuiwal)
+- 📸 Instagram: [@aiwithdpk](https://instagram.com/aiwithdpk) · [@deepaksuiwal](https://instagram.com/deepaksuiwal)
 - 𝕏 X: [@theDeepakSuiwal](https://x.com/theDeepakSuiwal)
 - 💼 LinkedIn: [Deepak Suiwal](https://www.linkedin.com/in/deepaksuiwal)
 - ✉️ Email: contact@deepaksuiwal.com
