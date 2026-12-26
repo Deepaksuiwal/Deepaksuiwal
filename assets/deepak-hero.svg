@@ -1,53 +1,121 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Deepak Suiwal — AI Agency">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Deepak Suiwal — Founder &amp; CEO of BizvaAI">
   <defs>
-    <linearGradient id="deepakHeroRed" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#FF1E1E"/>
-      <stop offset="100%" stop-color="#FF6B00"/>
+    <linearGradient id="dpkHero_bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0F17"/>
+      <stop offset="55%" stop-color="#121824"/>
+      <stop offset="100%" stop-color="#171219"/>
     </linearGradient>
-  <pattern id="deepakHeroGrid" width="36" height="36" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="2" fill="#F1EDEA"/>
+
+    <linearGradient id="dpkHero_accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF2E2E"/>
+      <stop offset="50%" stop-color="#FF5A1F"/>
+      <stop offset="100%" stop-color="#FF8A00">
+        <animate attributeName="stop-color" values="#FF8A00;#FF2E2E;#FF8A00" dur="6s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+
+    <radialGradient id="dpkHero_glowLeft" cx="20%" cy="20%" r="55%">
+      <stop offset="0%" stop-color="#FF2E2E" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#FF2E2E" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="dpkHero_glowRight" cx="82%" cy="50%" r="45%">
+      <stop offset="0%" stop-color="#FF6B00" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#FF6B00" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="dpkHero_grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#FFFFFF" stroke-width="0.6" stroke-opacity="0.045"/>
+      <circle cx="0" cy="0" r="1" fill="#FFFFFF" fill-opacity="0.08"/>
     </pattern>
-    <filter id="deepakHeroGlow" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="6" result="blur"/>
+
+    <filter id="dpkHero_softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
       </feMerge>
     </filter>
+
+    <clipPath id="dpkHero_cardClip">
+      <rect x="1" y="1" width="1198" height="338" rx="18"/>
+    </clipPath>
   </defs>
 
-  <rect width="1200" height="360" fill="#FFFFFF"/>
-  <rect width="1200" height="360" fill="url(#deepakHeroGrid)"/>
+  <g clip-path="url(#dpkHero_cardClip)">
+    <!-- Base surface & technical grid -->
+    <rect width="1200" height="340" fill="url(#dpkHero_bgGrad)"/>
+    <rect width="1200" height="340" fill="url(#dpkHero_grid)"/>
+    <rect width="1200" height="340" fill="url(#dpkHero_glowLeft)"/>
+    <rect width="1200" height="340" fill="url(#dpkHero_glowRight)"/>
 
-  <!-- soft red wash, bottom right -->
-  <ellipse cx="1020" cy="330" rx="420" ry="180" fill="#FF1E1E" opacity="0.07"/>
-  <ellipse cx="180" cy="20" rx="300" ry="120" fill="#FF6B00" opacity="0.05"/>
+    <!-- Left column: identity -->
+    <g transform="translate(64, 58)">
+      <!-- Status pill -->
+      <rect x="0" y="0" width="232" height="28" rx="14" fill="#1B2230" stroke="#2D3748" stroke-width="1"/>
+      <circle cx="18" cy="14" r="4" fill="#22C55E">
+        <animate attributeName="opacity" values="1;0.4;1" dur="2.4s" repeatCount="indefinite"/>
+      </circle>
+      <text x="32" y="18.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#CBD5E1" letter-spacing="1.2">BIZVAAI · JAIPUR, INDIA</text>
 
-  <!-- underline -->
-  <path d="M66 268 H 470" stroke="#FF1E1E" stroke-width="7" stroke-linecap="round"/>
-  <text x="64" y="148" font-family="Poppins, Arial, Helvetica, sans-serif" font-size="66" font-weight="800" fill="#1F2328" letter-spacing="-1">Deepak Suiwal</text>
-  <text x="66" y="196" font-family="Poppins, Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#FF1E1E">AI Agency — Real builds, no gyaan</text>
-  <text x="66" y="236" font-family="Inter, Arial, Helvetica, sans-serif" font-size="19" font-weight="600" fill="#5A6470">AI agents that reply, follow up &amp; close 24/7</text>
+      <!-- Name -->
+      <text x="0" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="58" font-weight="800" fill="#F8FAFC" letter-spacing="-1.2">Deepak Suiwal</text>
 
-  <!-- floating orbs, right side -->
-  <g>
-    <circle cx="1010" cy="120" r="54" fill="#FF1E1E"/>
-    <circle cx="1010" cy="120" r="54" fill="none" stroke="#FF1E1E" stroke-width="2" opacity="0.35">
-      <animate attributeName="r" values="54; 66; 54" dur="3.2s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.35; 0; 0.35" dur="3.2s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="900" cy="205" r="34" fill="#FF6B00">
-      <animateTransform attributeName="transform" type="translate" values="0 0; 0 -12; 0 0" dur="4s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="1108" cy="220" r="22" fill="#1F2328">
-      <animateTransform attributeName="transform" type="translate" values="0 0; 0 10; 0 0" dur="4.6s" repeatCount="indefinite"/>
-    </circle>
-    <text x="1010" y="138" text-anchor="middle" font-family="Poppins, Arial, Helvetica, sans-serif" font-size="44" font-weight="800" fill="#FFFFFF">AI</text>
+      <!-- Role line -->
+      <text x="2" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="23" font-weight="700" fill="url(#dpkHero_accentGrad)">Founder &amp; CEO · BizvaAI</text>
+
+      <!-- Positioning line -->
+      <text x="2" y="176" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="500" fill="#94A3B8">AI systems that work while you focus on your business.</text>
+
+      <!-- Glowing underline with subtle animated highlight -->
+      <line x1="2" y1="204" x2="430" y2="204" stroke="#2D3748" stroke-width="3" stroke-linecap="round"/>
+      <path d="M 2 204 L 310 204" stroke="url(#dpkHero_accentGrad)" stroke-width="4" stroke-linecap="round" filter="url(#dpkHero_softGlow)">
+        <animate attributeName="stroke-dasharray" values="180 430;310 430;180 430" dur="5s" repeatCount="indefinite"/>
+      </path>
+
+      <!-- Micro-tags -->
+      <text x="2" y="236" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#64748B" letter-spacing="0.6">WEBSITES  ·  AI AGENTS  ·  N8N AUTOMATION  ·  VIBE CODING</text>
+    </g>
+
+    <!-- Right side: restrained orbital geometry & animated workflow signal -->
+    <g transform="translate(955, 170)">
+      <!-- Outer dashed orbital ring -->
+      <circle cx="0" cy="0" r="118" fill="none" stroke="#334155" stroke-width="1" stroke-dasharray="5 7">
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="42s" repeatCount="indefinite"/>
+      </circle>
+
+      <!-- Middle counter-rotating ring -->
+      <circle cx="0" cy="0" r="84" fill="none" stroke="#FF5A1F" stroke-width="1.2" stroke-opacity="0.35" stroke-dasharray="28 14 8 14">
+        <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="28s" repeatCount="indefinite"/>
+      </circle>
+
+      <!-- Connecting automation signal path -->
+      <path id="dpkHero_signalPath" d="M -135 -48 C -65 -48, -45 0, 0 0 C 45 0, 65 48, 135 48" fill="none" stroke="url(#dpkHero_accentGrad)" stroke-width="2" stroke-opacity="0.65"/>
+      <path d="M -135 48 C -65 48, -45 0, 0 0 C 45 0, 65 -48, 135 -48" fill="none" stroke="#475569" stroke-width="1.2" stroke-dasharray="4 4"/>
+
+      <!-- Animated signal pulse along path -->
+      <circle r="4.5" fill="#FF8A00" filter="url(#dpkHero_softGlow)">
+        <animateMotion dur="3.4s" repeatCount="indefinite">
+          <mpath href="#dpkHero_signalPath"/>
+        </animateMotion>
+      </circle>
+
+      <!-- Satellite nodes (static fallback positions preserved) -->
+      <circle cx="-135" cy="-48" r="6" fill="#1E293B" stroke="#FF2E2E" stroke-width="2"/>
+      <circle cx="-135" cy="48" r="5" fill="#1E293B" stroke="#64748B" stroke-width="1.8"/>
+      <circle cx="135" cy="-48" r="5" fill="#1E293B" stroke="#64748B" stroke-width="1.8"/>
+      <circle cx="135" cy="48" r="6" fill="#1E293B" stroke="#FF8A00" stroke-width="2"/>
+
+      <!-- Center hub -->
+      <circle cx="0" cy="0" r="42" fill="#111827" stroke="url(#dpkHero_accentGrad)" stroke-width="2.2"/>
+      <circle cx="0" cy="0" r="42" fill="none" stroke="#FF2E2E" stroke-width="1.5" opacity="0.35">
+        <animate attributeName="r" values="42;56;42" dur="3.6s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.4;0;0.4" dur="3.6s" repeatCount="indefinite"/>
+      </circle>
+      <text x="0" y="6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="18" font-weight="700" fill="#F8FAFC" letter-spacing="1.5">AI</text>
+    </g>
   </g>
 
-  <!-- small plus marks -->
-  <g fill="#FF1E1E" opacity="0.55">
-    <path d="M700 92 h14 v-14 h6 v14 h14 v6 h-14 v14 h-6 v-14 h-14 z"/>
-    <path d="M840 300 h10 v-10 h5 v10 h10 v5 h-10 v10 h-5 v-10 h-10 z"/>
-  </g>
+  <!-- Crisp outer border -->
+  <rect x="1" y="1" width="1198" height="338" rx="18" fill="none" stroke="#262E3D" stroke-width="1.5"/>
 </svg>
