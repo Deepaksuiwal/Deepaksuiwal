@@ -16,17 +16,46 @@
 
 ---
 
-## 👋 About Me
+<div align="center">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/about/about-header-static.png" />
+  <img src="assets/about/about-header.svg" alt="01 / ABOUT ME — Building intelligent systems for a smarter tomorrow." width="100%" />
+</picture>
+</div>
 
-Hi, I'm **Deepak Suiwal**.
+<br />
 
-I'm the **Founder & CEO of [BizvaAi](https://bizvaai.com)**, an AI company based in **Jaipur, Rajasthan, India**, focused on building practical AI agents, intelligent automation systems, and no-code digital solutions.
+I'm **Deepak Suiwal**, Founder & CEO of **[BizvaAi](https://bizvaai.com)** — an AI company focused on building practical AI agents, intelligent automation systems, and no-code digital solutions.
 
-With **2 years of freelance experience**, I focus on helping businesses, startups, and creators simplify complex workflows, automate repetitive tasks, and turn ideas into functional digital products.
+With two years of freelance experience, I help businesses, startups, and creators simplify complex workflows, automate repetitive tasks, and transform ideas into functional digital products.
 
-My approach combines artificial intelligence, no-code development, workflow engineering, and modern digital tools to create practical, scalable solutions for real-world business needs.
+My focus is on building practical AI solutions that create meaningful business value.
 
-My mission is to make AI and automation more accessible, useful, and effective for businesses.
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/about/card-1-freelance-static.png" />
+    <img src="assets/about/card-1-freelance.svg" alt="2 Years — Freelance Experience" width="405" />
+  </picture>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/about/card-2-bizvaai-static.png" />
+    <img src="assets/about/card-2-bizvaai.svg" alt="BizvaAi — AI Company Founder" width="405" />
+  </picture>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/about/card-3-automation-static.png" />
+    <img src="assets/about/card-3-automation.svg" alt="AI Automation — Intelligent Systems" width="405" />
+  </picture>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/about/card-4-nocode-static.png" />
+    <img src="assets/about/card-4-nocode.svg" alt="No-Code — Digital Product Building" width="405" />
+  </picture>
+</p>
+
+<div align="center">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/about/mission-tagline-static.png" />
+  <img src="assets/about/mission-tagline.svg" alt="Build Smart. Automate Better. Create Real Impact." width="100%" />
+</picture>
+</div>
 
 <div align="center">
 <picture>
