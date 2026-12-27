@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-label="Product Development Methodology Roadmap: Research &amp; Discovery → Design &amp; Prototype → Build &amp; Test → Deploy &amp; Improve">
+  <defs>
+    <pattern id="rm_dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.15" fill="#E2E8F0"/></pattern>
+    <filter id="rm_sh" x="-8%" y="-8%" width="116%" height="120%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0F172A" flood-opacity="0.045"/></filter>
+    <path id="rm_track" d="M 154 176 L 1046 176" fill="none"/>
+  </defs>
+  <rect x="1" y="1" width="1198" height="308" rx="18" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.4"/>
+  <rect x="2" y="56" width="1196" height="250" rx="16" fill="url(#rm_dots)"/>
+  <path d="M 1 19 A 18 18 0 0 1 19 1 H 1181 A 18 18 0 0 1 1199 19 V 56 H 1 Z" fill="#FFFFFF"/>
+  <line x1="1" y1="56" x2="1199" y2="56" stroke="#E2E8F0" stroke-width="1.2"/>
+  <rect x="26" y="16" width="268" height="24" rx="12" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1"/>
+  <text x="160" y="32" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#2563EB">PRODUCT DEVELOPMENT METHODOLOGY</text>
+  <text x="310" y="33" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#0F172A">How Ideas Move Into Practical Systems</text>
+  <text x="1174" y="32" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#64748B">General Approach · Non-Project Specific</text>
+  <line x1="286" y1="176" x2="319" y2="176" stroke="#BFDBFE" stroke-width="2.4"/>
+  <path d="M 314 171 L 321 176 L 314 181" fill="none" stroke="#2563EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="580" y1="176" x2="613" y2="176" stroke="#BFDBFE" stroke-width="2.4"/>
+  <path d="M 608 171 L 615 176 L 608 181" fill="none" stroke="#2563EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="874" y1="176" x2="907" y2="176" stroke="#BFDBFE" stroke-width="2.4"/>
+  <path d="M 902 171 L 909 176 L 902 181" fill="none" stroke="#2563EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle r="6" fill="#2563EB" opacity="0.22"><animateMotion dur="11.0s" repeatCount="indefinite"><mpath href="#rm_track"/></animateMotion></circle>
+  <circle r="4.2" fill="#2563EB"><animateMotion dur="11.0s" repeatCount="indefinite"><mpath href="#rm_track"/></animateMotion></circle>
+  <g transform="translate(34, 84)">
+    <rect x="0" y="0" width="248" height="184" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5" filter="url(#rm_sh)">
+      <animate attributeName="stroke" values="#E2E8F0;#E2E8F0;#2563EB;#2563EB;#E2E8F0;#E2E8F0" keyTimes="0;0.00;0.02;0.20;0.22;1" dur="11.0s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="18" y="18" width="84" height="22" rx="7" fill="#EFF6FF"/>
+    <text x="60" y="33" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#2563EB">PHASE 01</text>
+    <rect x="190" y="16" width="40" height="40" rx="11" fill="#EFF6FF"/>
+    <g transform="translate(210, 36)"><circle cx="-1.5" cy="-1.5" r="6.8" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.7"/><path d="M3.8 3.8L9 9" stroke="#2563EB" stroke-width="2" stroke-linecap="round"/></g>
+    <text x="18" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17.5" font-weight="800" fill="#0F172A">Research &amp; Discovery</text>
+    <text x="18" y="116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#475569">Understand business goals,</text>
+    <text x="18" y="136" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#475569">challenges, &amp; AI fit.</text>
+    <circle cx="248" cy="92" r="4.2" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.6"/>
+  </g>
+  <g transform="translate(328, 84)">
+    <rect x="0" y="0" width="248" height="184" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5" filter="url(#rm_sh)">
+      <animate attributeName="stroke" values="#E2E8F0;#E2E8F0;#2563EB;#2563EB;#E2E8F0;#E2E8F0" keyTimes="0;0.24;0.26;0.44;0.46;1" dur="11.0s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="18" y="18" width="84" height="22" rx="7" fill="#EFF6FF"/>
+    <text x="60" y="33" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#2563EB">PHASE 02</text>
+    <rect x="190" y="16" width="40" height="40" rx="11" fill="#EFF6FF"/>
+    <g transform="translate(210, 36)"><rect x="-8.5" y="-8.5" width="7" height="7" rx="1.5" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5"/><rect x="1.5" y="-8.5" width="7" height="7" rx="1.5" fill="none" stroke="#2563EB" stroke-width="1.5"/><rect x="-8.5" y="1.5" width="17" height="7" rx="1.5" fill="none" stroke="#2563EB" stroke-width="1.5"/></g>
+    <text x="18" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17.5" font-weight="800" fill="#0F172A">Design &amp; Prototype</text>
+    <text x="18" y="116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#475569">Design workflows, UI,</text>
+    <text x="18" y="136" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#475569">&amp; practical prototypes.</text>
+    <circle cx="0" cy="92" r="4.2" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.6"/>
+    <circle cx="248" cy="92" r="4.2" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.6"/>
+  </g>
+  <g transform="translate(622, 84)">
+    <rect x="0" y="0" width="248" height="184" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5" filter="url(#rm_sh)">
+      <animate attributeName="stroke" values="#E2E8F0;#E2E8F0;#2563EB;#2563EB;#E2E8F0;#E2E8F0" keyTimes="0;0.48;0.50;0.68;0.70;1" dur="11.0s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="18" y="18" width="84" height="22" rx="7" fill="#EFF6FF"/>
+    <text x="60" y="33" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#2563EB">PHASE 03</text>
+    <rect x="190" y="16" width="40" height="40" rx="11" fill="#EFF6FF"/>
+    <g transform="translate(210, 36)"><path d="M-4.5 -5.5L-9.5 0l5 5.5M4.5 -5.5L9.5 0l-5 5.5M1.5 -7l-3 14" fill="none" stroke="#2563EB" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <text x="18" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17.5" font-weight="800" fill="#0F172A">Build &amp; Test</text>
+    <text x="18" y="116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#475569">Integrate models, APIs,</text>
+    <text x="18" y="136" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#475569">apps &amp; test reliability.</text>
+    <circle cx="0" cy="92" r="4.2" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.6"/>
+    <circle cx="248" cy="92" r="4.2" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.6"/>
+  </g>
+  <g transform="translate(916, 84)">
+    <rect x="0" y="0" width="248" height="184" rx="14" fill="#FFFFFF" stroke="#BBF7D0" stroke-width="1.5" filter="url(#rm_sh)">
+      <animate attributeName="stroke" values="#BBF7D0;#BBF7D0;#16A34A;#16A34A;#BBF7D0;#BBF7D0" keyTimes="0;0.72;0.74;0.92;0.94;1" dur="11.0s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="18" y="18" width="84" height="22" rx="7" fill="#F0FDF4"/>
+    <text x="60" y="33" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#16A34A">PHASE 04</text>
+    <rect x="190" y="16" width="40" height="40" rx="11" fill="#F0FDF4"/>
+    <g transform="translate(210, 36)"><circle cx="0" cy="0" r="9.2" fill="#F0FDF4" stroke="#16A34A" stroke-width="1.7"/><path d="M-4 0.5l2.8 3 5.5-6" fill="none" stroke="#16A34A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <text x="18" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17.5" font-weight="800" fill="#0F172A">Deploy &amp; Improve</text>
+    <text x="18" y="116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#475569">Ship validated systems,</text>
+    <text x="18" y="136" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#475569">review &amp; iterate.</text>
+    <circle cx="0" cy="92" r="4.2" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.6"/>
+  </g>
+</svg>

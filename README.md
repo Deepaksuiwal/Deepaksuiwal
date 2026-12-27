@@ -391,12 +391,94 @@ Curated directory documenting verified AI voice, video, automation, and analytic
 </picture>
 </div>
 
-## 🚀 Currently Building
+<div align="center">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/currently-building/animations/building-header-static.png" />
+  <img src="assets/currently-building/animations/building-header.svg" alt="06 / IN DEVELOPMENT — Currently Building: Exploring ideas. Building solutions. Shaping the future." width="100%" />
+</picture>
+</div>
 
-- **BizvaAi** — Building an AI company focused on practical AI agents, workflow automation, and intelligent business systems.
-- **AI Automation Workflows** — Developing reusable automation workflows for practical business operations.
-- **AI Tools for Creators** — Building and exploring useful AI-powered tools for creators and digital professionals.
-- **Personal Portfolio** — Improving my professional online presence and showcasing real projects and capabilities.
+<br />
+
+<p align="center">
+  <a href="https://bizvaai.com">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/currently-building/cards/card-01-bizvaai-static.png" />
+      <img src="assets/currently-building/cards/card-01-bizvaai.svg" alt="BizvaAi — AI Company &amp; Business Solutions (Live &amp; Improving)" width="405" />
+    </picture>
+  </a>
+  <a href="https://github.com/Deepaksuiwal/dpk-assistant">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/currently-building/cards/card-02-ai-agents-static.png" />
+      <img src="assets/currently-building/cards/card-02-ai-agents.svg" alt="AI Agent Systems — Intelligent AI Assistants (Prototyping)" width="405" />
+    </picture>
+  </a>
+  <a href="https://github.com/Deepaksuiwal/n8n-workflows">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/currently-building/cards/card-03-n8n-workflows-static.png" />
+      <img src="assets/currently-building/cards/card-03-n8n-workflows.svg" alt="n8n Automation Workflows — Workflow Engineering (In Development)" width="405" />
+    </picture>
+  </a>
+  <a href="https://github.com/Deepaksuiwal/ai-tools-for-creators">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/currently-building/cards/card-04-creator-tools-static.png" />
+      <img src="assets/currently-building/cards/card-04-creator-tools.svg" alt="AI Tools for Creators — Digital Products (Testing)" width="405" />
+    </picture>
+  </a>
+  <a href="https://deepaksuiwal.com">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/currently-building/cards/card-05-portfolio-static.png" />
+      <img src="assets/currently-building/cards/card-05-portfolio.svg" alt="Personal Portfolio — Professional Digital Identity (Live &amp; Improving)" width="405" />
+    </picture>
+  </a>
+  <a href="https://github.com/Deepaksuiwal/ai-tools-for-creators">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/currently-building/cards/card-06-research-static.png" />
+      <img src="assets/currently-building/cards/card-06-research.svg" alt="AI Research &amp; Experiments — Research &amp; Innovation (Researching)" width="405" />
+    </picture>
+  </a>
+</p>
+
+<br />
+
+<div align="center">
+<picture>
+  <source media="(max-width: 720px) and (prefers-reduced-motion: reduce)" srcset="assets/currently-building/roadmap/development-roadmap-mobile-static.png" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/currently-building/roadmap/development-roadmap-static.png" />
+  <source media="(max-width: 720px)" srcset="assets/currently-building/roadmap/development-roadmap-mobile.svg" />
+  <img src="assets/currently-building/roadmap/development-roadmap-animated.svg" alt="Product Development Methodology: Phase 01 Research &amp; Discovery → Phase 02 Design &amp; Prototype → Phase 03 Build &amp; Test → Phase 04 Deploy &amp; Improve" width="100%" />
+</picture>
+</div>
+
+<details>
+<summary>View active focus areas &amp; product development methodology</summary>
+
+#### Active Initiatives
+
+- **BizvaAi** *(`Live & Improving`)* — Building an AI company focused on intelligent AI agents, WhatsApp automation, and practical no-code business solutions ([bizvaai.com](https://bizvaai.com) · [bizvaai-website](https://github.com/Deepaksuiwal/bizvaai-website)).
+- **AI Agent Systems** *(`Prototyping`)* — Prototyping grounded AI assistants for multilingual customer support (`English`, `Hindi`, `Hinglish`), lead qualification, and operational tasks ([dpk-assistant](https://github.com/Deepaksuiwal/dpk-assistant)).
+- **n8n Automation Workflows** *(`In Development`)* — Engineering reusable automation blueprints connecting webhooks, REST APIs, schedules, and business communication channels ([n8n-workflows](https://github.com/Deepaksuiwal/n8n-workflows)).
+- **AI Tools for Creators** *(`Testing`)* — Testing and documenting practical AI voice, video, and automation tools alongside plainspoken Hinglish creator prompt workflows ([ai-tools-for-creators](https://github.com/Deepaksuiwal/ai-tools-for-creators) · [ai-prompt-library](https://github.com/Deepaksuiwal/ai-prompt-library)).
+- **Personal Portfolio** *(`Live & Improving`)* — Iterating my founder presence, responsive UI presentation, and transparent project case documentation ([deepaksuiwal.com](https://deepaksuiwal.com) · [deepaksuiwal-website](https://github.com/Deepaksuiwal/deepaksuiwal-website)).
+- **AI Research &amp; Experiments** *(`Researching`)* — Exploring modern AI models (`Claude`, `Google Gemini`, `OpenAI`) alongside no-code databases (`Notion`, `Airtable`, `Supabase`) for practical workflow reliability.
+
+#### General Product Development Methodology *(Non-Project Specific)*
+
+1. **Phase 01 · Research &amp; Discovery** — Understand business challenges, explore opportunities, and identify appropriate AI solutions.
+2. **Phase 02 · Design &amp; Prototype** — Design workflows, interfaces, and practical no-code prototypes.
+3. **Phase 03 · Build &amp; Test** — Integrate AI models, automation tools, APIs, and business applications; test reliability.
+4. **Phase 04 · Deploy &amp; Improve** — Deploy validated solutions, evaluate real-world behavior, and continuously improve.
+
+</details>
+
+<br />
+
+<div align="center">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/currently-building/animations/building-footer-static.png" />
+  <img src="assets/currently-building/animations/building-footer.svg" alt="Always learning. Always building. Always evolving." width="100%" />
+</picture>
+</div>
 
 <div align="center">
 <picture>
