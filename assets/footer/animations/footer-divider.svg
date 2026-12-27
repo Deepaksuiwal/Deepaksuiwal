@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="8" viewBox="0 0 860 8" role="img" aria-label="Subtle Blue Divider">
+  <defs>
+    <linearGradient id="fd_g" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#2563EB" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="2.5" width="860" height="3" rx="1.5" fill="#E2E8F0"/>
+  <rect x="0" y="2" width="240" height="4" rx="2" fill="url(#fd_g)">
+    <animate attributeName="x" values="-240;860" dur="9s" repeatCount="indefinite"/>
+  </rect>
+</svg>

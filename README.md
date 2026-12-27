@@ -876,7 +876,12 @@ Working independently on AI-powered digital solutions, workflow automation, no-c
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banners/footer-dark.svg" />
-  <img src="assets/banners/footer-light.svg" alt="Build Smart. Automate Better. Create Real Impact. — Deepak Suiwal | Founder & CEO, BizvaAi" width="100%" />
+  <source media="(max-width: 720px)" srcset="assets/footer/premium-footer-mobile.svg" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/footer/premium-footer-static.png" />
+  <img src="assets/footer/premium-footer-animated.svg" alt="12 / BUILT WITH PURPOSE — Build Smart. Automate Better. Create Real Impact. Deepak Suiwal, Founder &amp; CEO at BizvaAi (AI Company), Jaipur, Rajasthan, India." width="100%" />
 </picture>
 </div>
+
+<p align="center">
+  <sub>© 2026 Deepak Suiwal · Founder &amp; CEO, <a href="https://bizvaai.com">BizvaAi</a> (Artificial Intelligence Company) · Jaipur, Rajasthan, India</sub>
+</p>

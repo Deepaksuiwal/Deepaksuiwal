@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="400" viewBox="0 0 1600 400" role="img" aria-label="12 / BUILT WITH PURPOSE — Deepak Suiwal, Founder &amp; CEO at BizvaAi (AI Company), Jaipur, Rajasthan, India">
+  <defs>
+    <linearGradient id="pf_beam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#2563EB" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="pf_clip"><rect x="2" y="2" width="1596" height="396" rx="24"/></clipPath>
+  </defs>
+
+  <rect x="2" y="2" width="1596" height="396" rx="24" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <rect x="2" y="2" width="1596" height="4" rx="2" fill="#E2E8F0"/>
+
+  <g clip-path="url(#pf_clip)">
+    <rect x="-260" y="1" width="280" height="4" rx="2" fill="url(#pf_beam)"><animate attributeName="x" values="-260;1600" dur="10s" repeatCount="indefinite"/></rect>
+    <!-- Subtle top corner soft-blue glow -->
+    <circle cx="150" cy="40" r="220" fill="#EFF6FF" opacity="0.65"/>
+    <circle cx="1460" cy="40" r="220" fill="#EFF6FF" opacity="0.65"/>
+
+    <!-- Layered architectural bottom waves -->
+    <g><animateTransform attributeName="transform" type="translate" values="0 0;-180 0;0 0" dur="14s" repeatCount="indefinite"/>
+      <path d="M0 302 C260 264, 520 340, 800 300 C1080 262, 1340 338, 1600 302 C1860 264, 2120 340, 2400 300 L2400 402 L0 402 Z" fill="#EFF6FF"/>
+    </g>
+    <g><animateTransform attributeName="transform" type="translate" values="-160 0;0 0;-160 0" dur="18s" repeatCount="indefinite"/>
+      <path d="M0 334 C300 364, 580 294, 880 334 C1180 370, 1420 302, 1600 334 C1880 366, 2160 296, 2400 334 L2400 402 L0 402 Z" fill="#BFDBFE" opacity="0.48"/>
+    </g>
+    <path d="M0 366 C400 344, 780 388, 1200 360 C1380 348, 1510 376, 1600 364 L1600 402 L0 402 Z" fill="#2563EB" opacity="0.16"/>
+  </g>
+
+  <!-- Eyebrow tag -->
+  <rect x="652" y="34" width="296" height="32" rx="16" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.3"/>
+  <text x="800" y="55" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700" fill="#2563EB" letter-spacing="1.2">12 / BUILT WITH PURPOSE</text>
+
+  <!-- Identity Lockup: DS. + BizvaAi -->
+  <g transform="translate(658, 86)">
+    <g transform="scale(1.16667)"><rect x="1" y="1" width="46" height="46" rx="13" fill="#0F172A"/><text x="24" y="31" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#FFFFFF" letter-spacing="-0.8">DS<tspan fill="#60A5FA">.</tspan></text></g>
+    <rect x="74" y="10" width="2" height="36" rx="1" fill="#E2E8F0"/>
+    <g transform="translate(94, 5)"><g transform="scale(0.71875)"><rect x="2" y="2" width="60" height="60" rx="16" fill="#0F172A"/><rect x="5" y="5" width="54" height="54" rx="13" fill="#2563EB"/><path d="M36 12L19 36h12l-3 16 17-24H33l3-16z" fill="#C6F432" stroke="#0F172A" stroke-width="2.5" stroke-linejoin="round"/></g></g>
+    <text x="152" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="27" font-weight="800" fill="#0F172A" letter-spacing="-0.6">Bizva<tspan fill="#2563EB">Ai</tspan></text>
+  </g>
+
+  <!-- Headline & Mission -->
+  <text x="800" y="196" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" fill="#0F172A" letter-spacing="-0.9">Build Smart. <tspan fill="#2563EB">Automate Better.</tspan> Create Real Impact.</text>
+  <text x="800" y="234" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19.5" font-weight="500" fill="#475569">Deepak Suiwal — Founder &amp; CEO at BizvaAi (AI Company) · Jaipur, Rajasthan, India</text>
+
+  <!-- Verified compact channel pills inside card -->
+  <g transform="translate(362, 260)">
+    <rect x="0" y="0" width="186" height="38" rx="19" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.3"/>
+    <text x="93" y="24" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700" fill="#2563EB">bizvaai.com</text>
+
+    <rect x="202" y="0" width="218" height="38" rx="19" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.3"/>
+    <text x="311" y="24" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700" fill="#0F172A">deepaksuiwal.com</text>
+
+    <rect x="436" y="0" width="214" height="38" rx="19" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.3"/>
+    <text x="543" y="24" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700" fill="#475569">in/deepaksuiwal</text>
+
+    <rect x="666" y="0" width="210" height="38" rx="19" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.3"/>
+    <text x="771" y="24" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700" fill="#475569">@deepaksuiwal</text>
+  </g>
+</svg>

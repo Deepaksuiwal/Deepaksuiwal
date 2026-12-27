@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="110" viewBox="0 0 1600 110" role="img" aria-label="Decorative Layered Blue Waves">
+  <rect width="1600" height="110" fill="#FFFFFF"/>
+  <path d="M0 44 C320 12, 540 80, 880 42 C1180 10, 1380 72, 1600 36 L1600 110 L0 110 Z" fill="#EFF6FF"/>
+  <path d="M0 64 C280 94, 620 26, 980 68 C1260 96, 1440 46, 1600 62 L1600 110 L0 110 Z" fill="#BFDBFE" opacity="0.45"/>
+  <path d="M0 84 C360 60, 720 104, 1120 76 C1340 60, 1490 88, 1600 78 L1600 110 L0 110 Z" fill="#2563EB" opacity="0.16"/>
+</svg>
