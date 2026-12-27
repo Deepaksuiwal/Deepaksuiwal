@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="324" viewBox="0 0 600 324" role="img" aria-label="Deployment &amp; Infrastructure: Vercel, GitHub Pages, Hostinger, Docker">
+  <defs>
+    <filter id="category-06-infra_sh" x="-6%" y="-6%" width="112%" height="118%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0F172A" flood-opacity="0.045"/>
+    </filter>
+    
+  </defs>
+
+  <g filter="url(#category-06-infra_sh)">
+    <rect x="8" y="8" width="584" height="308" rx="20" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.4"/>
+
+    <!-- Category Header -->
+    <text x="32" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#2563EB" letter-spacing="0.9">CATEGORY 06</text>
+    <text x="32" y="62" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20.5" font-weight="800" fill="#0F172A" letter-spacing="-0.3">Deployment &amp; Infrastructure</text>
+
+    <rect x="419" y="30" width="149" height="24" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="493.5" y="45.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#64748B">Verified + Learning</text>
+
+    <line x1="32" y1="78" x2="568" y2="78" stroke="#E2E8F0" stroke-width="1.1"/>
+    <rect x="32" y="77.2" width="42" height="2.4" rx="1.2" fill="#2563EB"/>
+
+    <g>
+  <g transform="translate(66.0, 130.0)">
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0; 0 -2.5; 0 0" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.4 0 0.2 1; 0.4 0 0.2 1" dur="5.2s" begin="0.0s" repeatCount="indefinite"/>
+      <rect width="72" height="72" rx="18" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1.4">
+        <animate attributeName="fill" values="#EFF6FF;#EFF6FF;#F1F5F9;#F1F5F9;#EFF6FF" keyTimes="0;0.1125;0.2500;0.96;1" dur="9.6s" repeatCount="indefinite"/>
+        <animate attributeName="stroke" values="#2563EB;#2563EB;#E2E8F0;#E2E8F0;#2563EB" keyTimes="0;0.1125;0.2500;0.96;1" dur="9.6s" repeatCount="indefinite"/>
+      </rect>
+      <g transform="translate(19.00, 19.00) scale(1.4167)">
+        <g fill="#0F172A"><path d="m12 1.608 12 20.784H0Z"/></g>
+      </g>
+    </g>
+  </g>
+  <text x="102" y="221.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#0F172A">Vercel</text>
+  <text x="102" y="238.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" fill="#64748B">Verified</text>
+</g><g>
+  <g transform="translate(198.0, 130.0)">
+    <g>
+      
+      <rect width="72" height="72" rx="18" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1.4">
+        <animate attributeName="fill" values="#F1F5F9;#F1F5F9;#EFF6FF;#F1F5F9;#F1F5F9" keyTimes="0;0.2500;0.3625;0.5000;1" dur="9.6s" repeatCount="indefinite"/>
+        <animate attributeName="stroke" values="#E2E8F0;#E2E8F0;#2563EB;#E2E8F0;#E2E8F0" keyTimes="0;0.2500;0.3625;0.5000;1" dur="9.6s" repeatCount="indefinite"/>
+      </rect>
+      <g transform="translate(19.00, 19.00) scale(1.4167)">
+        <g fill="none" stroke="#0F172A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M3 9h18"/><circle cx="6.5" cy="6.5" r="0.8" fill="#2563EB" stroke="none"/><circle cx="9.2" cy="6.5" r="0.8" fill="#64748B" stroke="none"/><path d="M7 13h10M7 16.5h6" stroke="#2563EB"/></g>
+      </g>
+    </g>
+  </g>
+  <text x="234" y="221.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#0F172A">GitHub Pages</text>
+  <text x="234" y="238.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" fill="#64748B">Verified</text>
+</g><g>
+  <g transform="translate(330.0, 130.0)">
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0; 0 -2.5; 0 0" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.4 0 0.2 1; 0.4 0 0.2 1" dur="5.2s" begin="2.8s" repeatCount="indefinite"/>
+      <rect width="72" height="72" rx="18" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1.4">
+        <animate attributeName="fill" values="#F1F5F9;#F1F5F9;#EFF6FF;#F1F5F9;#F1F5F9" keyTimes="0;0.5000;0.6125;0.7500;1" dur="9.6s" repeatCount="indefinite"/>
+        <animate attributeName="stroke" values="#E2E8F0;#E2E8F0;#2563EB;#E2E8F0;#E2E8F0" keyTimes="0;0.5000;0.6125;0.7500;1" dur="9.6s" repeatCount="indefinite"/>
+      </rect>
+      <g transform="translate(19.00, 19.00) scale(1.4167)">
+        <g fill="#673DE6"><path d="M16.415 0v7.16l5.785 3.384V2.949L16.415 0ZM1.8 0v11.237h18.815L14.89 8.09l-7.457-.003V3.024L1.8 0Zm14.615 20.894v-5.019l-7.514-.005c.007.033-5.82-3.197-5.82-3.197l19.119.091V24l-5.785-3.106ZM1.8 13.551v7.343l5.633 2.949v-6.988L1.8 13.551Z"/></g>
+      </g>
+    </g>
+  </g>
+  <text x="366" y="221.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#0F172A">Hostinger</text>
+  <text x="366" y="238.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#2563EB">Learning</text>
+</g><g>
+  <g transform="translate(462.0, 130.0)">
+    <g>
+      
+      <rect width="72" height="72" rx="18" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1.4">
+        <animate attributeName="fill" values="#F1F5F9;#F1F5F9;#EFF6FF;#F1F5F9;#F1F5F9" keyTimes="0;0.7500;0.8625;1.0000;1" dur="9.6s" repeatCount="indefinite"/>
+        <animate attributeName="stroke" values="#E2E8F0;#E2E8F0;#2563EB;#E2E8F0;#E2E8F0" keyTimes="0;0.7500;0.8625;1.0000;1" dur="9.6s" repeatCount="indefinite"/>
+      </rect>
+      <g transform="translate(19.00, 19.00) scale(1.4167)">
+        <g fill="#2496ED"><path d="M13.983 11.078h2.119a.186.186 0 00.186-.185V9.006a.186.186 0 00-.186-.186h-2.119a.185.185 0 00-.185.185v1.888c0 .102.083.185.185.185m-2.954-5.43h2.118a.186.186 0 00.186-.186V3.574a.186.186 0 00-.186-.185h-2.118a.185.185 0 00-.185.185v1.888c0 .102.082.185.185.185m0 2.716h2.118a.187.187 0 00.186-.186V6.29a.186.186 0 00-.186-.185h-2.118a.185.185 0 00-.185.185v1.887c0 .102.082.185.185.186m-2.93 0h2.12a.186.186 0 00.184-.186V6.29a.185.185 0 00-.185-.185H8.1a.185.185 0 00-.185.185v1.887c0 .102.083.185.185.186m-2.964 0h2.119a.186.186 0 00.185-.186V6.29a.185.185 0 00-.185-.185H5.136a.186.186 0 00-.186.185v1.887c0 .102.084.185.186.186m5.893 2.715h2.118a.186.186 0 00.186-.185V9.006a.186.186 0 00-.186-.186h-2.118a.185.185 0 00-.185.185v1.888c0 .102.082.185.185.185m-2.93 0h2.12a.185.185 0 00.184-.185V9.006a.185.185 0 00-.184-.186h-2.12a.185.185 0 00-.184.185v1.888c0 .102.083.185.185.185m-2.964 0h2.119a.185.185 0 00.185-.185V9.006a.185.185 0 00-.184-.186h-2.12a.186.186 0 00-.186.186v1.887c0 .102.084.185.186.185m-2.92 0h2.12a.185.185 0 00.184-.185V9.006a.185.185 0 00-.184-.186h-2.12a.185.185 0 00-.184.185v1.888c0 .102.082.185.185.185M23.763 9.89c-.065-.051-.672-.51-1.954-.51-.338.001-.676.03-1.01.087-.248-1.7-1.653-2.53-1.716-2.566l-.344-.199-.226.327c-.284.438-.49.922-.612 1.43-.23.97-.09 1.882.403 2.661-.595.332-1.55.413-1.744.42H.751a.751.751 0 00-.75.748 11.376 11.376 0 00.692 4.062c.545 1.428 1.355 2.48 2.41 3.124 1.18.723 3.1 1.137 5.275 1.137.983.003 1.963-.086 2.93-.266a12.248 12.248 0 003.823-1.389c.98-.567 1.86-1.288 2.61-2.136 1.252-1.418 1.998-2.997 2.553-4.4h.221c1.372 0 2.215-.549 2.68-1.009.309-.293.55-.65.707-1.046l.098-.288Z"/></g>
+      </g>
+    </g>
+  </g>
+  <text x="498" y="221.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#0F172A">Docker</text>
+  <text x="498" y="238.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#2563EB">Learning</text>
+</g>
+  </g>
+</svg>

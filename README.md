@@ -129,32 +129,69 @@ My focus is on building practical AI solutions that create meaningful business v
 </picture>
 </div>
 
-## 🛠️ Tools & Technology Stack
+<div align="center">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/tech-stack/animations/tech-header-static.png" />
+  <img src="assets/tech-stack/animations/tech-header.svg" alt="03 / MY TOOLKIT — Tools &amp; Technology Stack: Modern tools. Intelligent workflows. Powerful solutions." width="100%" />
+</picture>
+</div>
+
+<br />
+
+<div align="center">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/tech-stack/animations/tech-ecosystem-static.png" />
+  <img src="assets/tech-stack/animations/tech-ecosystem.svg" alt="Connected Technology Ecosystem: Artificial Intelligence → Workflow Automation → No-Code Development → Business Solutions" width="100%" />
+</picture>
+</div>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/icons/stack-ai-dark.svg" />
-    <img src="assets/icons/stack-ai-light.svg" alt="AI & LLM Platforms: OpenAI / ChatGPT, Claude, Google Gemini, Grok" width="405" />
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/tech-stack/cards/category-01-ai-static.png" />
+    <img src="assets/tech-stack/cards/category-01-ai.svg" alt="Category 01 — Artificial Intelligence: OpenAI, ChatGPT, Claude, Google Gemini" width="405" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/icons/stack-automation-dark.svg" />
-    <img src="assets/icons/stack-automation-light.svg" alt="Workflow Automation: n8n, Make, Zapier" width="405" />
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/tech-stack/cards/category-02-automation-static.png" />
+    <img src="assets/tech-stack/cards/category-02-automation.svg" alt="Category 02 — Workflow Automation: n8n, Make, Zapier" width="405" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/icons/stack-nocode-dark.svg" />
-    <img src="assets/icons/stack-nocode-light.svg" alt="No-Code & Business Tools: Notion, Airtable, Supabase" width="405" />
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/tech-stack/cards/category-03-nocode-static.png" />
+    <img src="assets/tech-stack/cards/category-03-nocode.svg" alt="Category 03 — No-Code &amp; Database (Currently Learning): Notion, Airtable, Supabase" width="405" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/icons/stack-dev-dark.svg" />
-    <img src="assets/icons/stack-dev-light.svg" alt="AI-Assisted Development: GitHub, Google Antigravity, Cursor, OpenAI Codex, Google AI Studio" width="405" />
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/tech-stack/cards/category-04-dev-static.png" />
+    <img src="assets/tech-stack/cards/category-04-dev.svg" alt="Category 04 — AI-Assisted Development: OpenAI Codex, GitHub, Cursor, Google Antigravity, Google AI Studio" width="405" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/icons/stack-integrations-dark.svg" />
-    <img src="assets/icons/stack-integrations-light.svg" alt="Integrations & Web Stack: REST APIs, Webhooks, JSON, TypeScript, HTML / CSS / JS" width="405" />
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/tech-stack/cards/category-05-integrations-static.png" />
+    <img src="assets/tech-stack/cards/category-05-integrations.svg" alt="Category 05 — Integrations &amp; Connectivity: REST APIs, Webhooks, JSON, API Integrations" width="405" />
+  </picture>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/tech-stack/cards/category-06-infra-static.png" />
+    <img src="assets/tech-stack/cards/category-06-infra.svg" alt="Category 06 — Deployment &amp; Infrastructure: Vercel, GitHub Pages, Hostinger, Docker" width="405" />
   </picture>
 </p>
 
-> **Stack transparency:** Blue-tinted tools (such as `n8n`, `Make`, `Google Gemini`, `Grok`, `GitHub`, `REST APIs`, `Webhooks`, `JSON`, `TypeScript`, and `HTML/CSS/JS`) are directly verifiable in my public repositories; neutral-tinted tools reflect my broader no-code, LLM, and AI-assisted build stack.
+<div align="center">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/tech-stack/animations/tech-footer-static.png" />
+  <img src="assets/tech-stack/animations/tech-footer.svg" alt="Powered by AI. Built with No-Code. Connected through Automation." width="100%" />
+</picture>
+</div>
+
+<details>
+<summary>View full technology stack breakdown (Verified vs. Currently Learning)</summary>
+
+| Category | Verified in Active Work &amp; Repositories | Currently Learning / Exploring |
+| :--- | :--- | :--- |
+| **01 · Artificial Intelligence** | OpenAI, ChatGPT, Claude, Google Gemini | — |
+| **02 · Workflow Automation** | n8n, Make, Zapier | — |
+| **03 · No-Code &amp; Database** | — | Notion, Airtable, Supabase |
+| **04 · AI-Assisted Development** | OpenAI Codex, GitHub, Cursor, Google Antigravity | Google AI Studio |
+| **05 · Integrations &amp; Connectivity** | REST APIs, Webhooks, JSON, API Integrations | — |
+| **06 · Deployment &amp; Infrastructure** | Vercel, GitHub Pages | Hostinger, Docker |
+
+</details>
 
 <div align="center">
 <picture>

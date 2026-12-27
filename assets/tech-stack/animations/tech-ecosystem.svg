@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="154" viewBox="0 0 860 154" role="img" aria-label="Connected Technology Ecosystem: Artificial Intelligence to Workflow Automation to No-Code Development to Business Solutions">
+  <rect x="1" y="1" width="858" height="152" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
+  <text x="28" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#64748B" letter-spacing="0.8">CONNECTED TECHNOLOGY ECOSYSTEM</text>
+  <text x="832" y="30" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#2563EB">AI → Automation → No-Code → Business Value</text>
+
+  <line x1="194" y1="91.0" x2="240" y2="91.0" stroke="#E2E8F0" stroke-width="2"/><path d="M234 87.0l5 4-5 4" fill="none" stroke="#2563EB" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><line x1="406" y1="91.0" x2="452" y2="91.0" stroke="#E2E8F0" stroke-width="2"/><path d="M446 87.0l5 4-5 4" fill="none" stroke="#2563EB" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><line x1="618" y1="91.0" x2="664" y2="91.0" stroke="#E2E8F0" stroke-width="2"/><path d="M658 87.0l5 4-5 4" fill="none" stroke="#2563EB" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path id="eco_track" d="M 111.0 91.0 L 747.0 91.0" fill="none" stroke="none"/>
+  <circle r="4.5" fill="#2563EB">
+    <animateMotion dur="9.6s" repeatCount="indefinite">
+      <mpath href="#eco_track"/>
+    </animateMotion>
+  </circle>
+
+  <g transform="translate(28, 48)">
+  <rect width="166" height="86" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.4">
+    <animate attributeName="fill" values="#EFF6FF;#EFF6FF;#FFFFFF;#FFFFFF;#EFF6FF" keyTimes="0;0.110;0.250;0.96;1" dur="9.6s" repeatCount="indefinite"/>
+    <animate attributeName="stroke" values="#2563EB;#2563EB;#E2E8F0;#E2E8F0;#2563EB" keyTimes="0;0.110;0.250;0.96;1" dur="9.6s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="65" y="10" width="36" height="28" rx="8" fill="#F1F5F9"/>
+  <g transform="translate(83, 24)"><path d="M0 -8l1.9 4.4L6.5 -1.5 1.9 0.4 0 5l-1.9-4.6-4.6-1.9 4.6-2.1z" fill="none" stroke="#2563EB" stroke-width="1.6" stroke-linejoin="round"/></g>
+  <text x="83" y="55" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Artificial</text>
+  <text x="83" y="72" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Intelligence</text>
+</g><g transform="translate(240, 48)">
+  <rect width="166" height="86" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.4">
+    <animate attributeName="fill" values="#FFFFFF;#FFFFFF;#EFF6FF;#FFFFFF;#FFFFFF" keyTimes="0;0.250;0.360;0.500;1" dur="9.6s" repeatCount="indefinite"/>
+    <animate attributeName="stroke" values="#E2E8F0;#E2E8F0;#2563EB;#E2E8F0;#E2E8F0" keyTimes="0;0.250;0.360;0.500;1" dur="9.6s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="65" y="10" width="36" height="28" rx="8" fill="#F1F5F9"/>
+  <g transform="translate(83, 24)"><circle cx="-6" cy="-4" r="2.6" fill="none" stroke="#2563EB" stroke-width="1.6"/><circle cx="6" cy="4" r="2.6" fill="none" stroke="#2563EB" stroke-width="1.6"/><path d="M-3 -4h5a3 3 0 0 1 3 3v3" fill="none" stroke="#2563EB" stroke-width="1.6"/></g>
+  <text x="83" y="55" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Workflow</text>
+  <text x="83" y="72" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Automation</text>
+</g><g transform="translate(452, 48)">
+  <rect width="166" height="86" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.4">
+    <animate attributeName="fill" values="#FFFFFF;#FFFFFF;#EFF6FF;#FFFFFF;#FFFFFF" keyTimes="0;0.500;0.610;0.750;1" dur="9.6s" repeatCount="indefinite"/>
+    <animate attributeName="stroke" values="#E2E8F0;#E2E8F0;#2563EB;#E2E8F0;#E2E8F0" keyTimes="0;0.500;0.610;0.750;1" dur="9.6s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="65" y="10" width="36" height="28" rx="8" fill="#F1F5F9"/>
+  <g transform="translate(83, 24)"><path d="M0 -7l7 3.8-7 3.8-7-3.8z" fill="none" stroke="#2563EB" stroke-width="1.5" stroke-linejoin="round"/><path d="M-7 1l7 3.8 7-3.8" fill="none" stroke="#2563EB" stroke-width="1.5" stroke-linecap="round"/></g>
+  <text x="83" y="55" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">No-Code</text>
+  <text x="83" y="72" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Development</text>
+</g><g transform="translate(664, 48)">
+  <rect width="166" height="86" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.4">
+    <animate attributeName="fill" values="#FFFFFF;#FFFFFF;#EFF6FF;#FFFFFF;#FFFFFF" keyTimes="0;0.750;0.860;1.000;1" dur="9.6s" repeatCount="indefinite"/>
+    <animate attributeName="stroke" values="#E2E8F0;#E2E8F0;#2563EB;#E2E8F0;#E2E8F0" keyTimes="0;0.750;0.860;1.000;1" dur="9.6s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="65" y="10" width="36" height="28" rx="8" fill="#F1F5F9"/>
+  <g transform="translate(83, 24)"><circle cx="0" cy="0" r="8" fill="none" stroke="#16A34A" stroke-width="1.6"/><path d="M-3.5 0.5l2.5 2.5 5-5.5" fill="none" stroke="#16A34A" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="83" y="55" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Business</text>
+  <text x="83" y="72" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Solutions</text>
+</g>
+</svg>
