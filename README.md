@@ -612,12 +612,77 @@ By combining AI agents, workflow engineering, modern no-code platforms, and inte
 </picture>
 </div>
 
-## 💼 Professional Experience
+<div align="center">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/experience/animations/experience-header-static.png" />
+  <img src="assets/experience/animations/experience-header.svg" alt="08 / PROFESSIONAL JOURNEY — Professional Experience: From independent problem-solving to building an AI company." width="100%" />
+</picture>
+</div>
 
-| Role | Organization / Scope | Duration | Focus Areas |
-| :--- | :--- | :--- | :--- |
-| **Founder & CEO** | **[BizvaAi](https://bizvaai.com)** *(AI Company)* | Present | AI product development, business automation solutions, AI agent development, company strategy, technology implementation |
-| **AI Automation & No-Code Developer** | **Freelance** | 2 Years | Workflow automation, AI-powered digital solutions, no-code tools, website development, AI integrations, practical business automation |
+<br />
+
+<div align="center">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/experience/cards/experience-highlights-static.png" />
+  <img src="assets/experience/cards/experience-highlights.svg" alt="Professional Experience Highlights: 2 Years Freelance Experience and Founder &amp; CEO at BizvaAi — AI Company." width="100%" />
+</picture>
+</div>
+
+<br />
+
+<div align="center">
+<picture>
+  <source media="(max-width: 720px)" srcset="assets/experience/timeline/career-timeline-mobile.svg" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/experience/timeline/career-timeline-static.png" />
+  <img src="assets/experience/timeline/career-timeline-animated.svg" alt="Professional Career Timeline: Founder &amp; CEO at BizvaAi (AI Company) and Freelance AI &amp; No-Code Developer (2 Years Experience)." width="100%" />
+</picture>
+</div>
+
+<br />
+
+<div align="center">
+<picture>
+  <source media="(max-width: 720px)" srcset="assets/experience/cards/professional-journey-mobile.svg" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/experience/cards/professional-journey-static.png" />
+  <img src="assets/experience/cards/professional-journey.svg" alt="Qualitative Career Development Journey: Independent Learning, Freelance Development, AI &amp; Automation Specialization, and AI Company Founder." width="100%" />
+</picture>
+</div>
+
+<br />
+
+<details>
+<summary>View accessible text summary of professional experience &amp; verified expertise</summary>
+
+### Founder &amp; CEO — [BizvaAi](https://bizvaai.com) *(Artificial Intelligence Company)*
+
+Building an **AI company** focused on practical artificial intelligence, intelligent automation systems, AI agents, and no-code digital solutions. Combines technology, product development, workflow engineering, and business strategy to create practical solutions for modern businesses.
+
+- **Key Focus Areas:** AI company strategy &amp; development · AI agent development · Intelligent business automation · No-code product development · Workflow architecture · AI-powered digital experiences · Technology integration · Product innovation
+- **Website:** [https://bizvaai.com](https://bizvaai.com)
+
+---
+
+### Freelance AI &amp; No-Code Developer — *Independent Practice (2 Years of Freelance Experience)*
+
+Working independently on AI-powered digital solutions, workflow automation, no-code development, and modern web experiences. Focused on transforming ideas into functional digital solutions using artificial intelligence, modern automation platforms, and practical development tools *(ongoing independent work alongside founder leadership, with no overlapping boundaries implied)*.
+
+- **Key Focus Areas:** AI automation workflows · No-code application development · AI-powered assistants · n8n workflow development · Website development · API &amp; tool integrations · Digital product development · AI-assisted development
+- **Portfolio:** [https://deepaksuiwal.com](https://deepaksuiwal.com)
+
+---
+
+- **Verified Expertise Areas:** `AI Agents` · `Workflow Automation` · `No-Code Development` · `AI-Assisted Development` · `n8n` · `API Integration` · `Website Development` · `Digital Product Development` · `Business Automation` · `Product Strategy`
+
+</details>
+
+<br />
+
+<div align="center">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/experience/animations/experience-divider-static.png" />
+  <img src="assets/experience/animations/experience-divider.svg" alt="Driven by curiosity. Built through experience. Focused on innovation. — Learn. Build. Innovate. Evolve." width="100%" />
+</picture>
+</div>
 
 <div align="center">
 <picture>
