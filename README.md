@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banners/hero-dark.svg" />
-  <img src="assets/banners/hero-light.svg" alt="Deepak Suiwal — Founder & CEO of BizvaAi" width="100%" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/banners/hero-static.png" />
+  <img src="assets/banners/hero-banner.gif" alt="Deepak Suiwal — Founder &amp; CEO of BizvaAi | Building AI Agents &amp; Automation Systems Using No-Code Tools" width="100%" />
 </picture>
 
 <br /><br />
