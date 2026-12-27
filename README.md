@@ -691,23 +691,62 @@ Working independently on AI-powered digital solutions, workflow automation, no-c
 </picture>
 </div>
 
-## 📊 GitHub Statistics & Activity
+<div align="center">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/statistics/animations/stats-header-static.png" />
+  <img src="assets/statistics/animations/stats-header.svg" alt="09 / DEVELOPMENT ANALYTICS — GitHub Statistics: Live repository metrics, contribution velocity, and language distribution." width="100%" />
+</picture>
+</div>
+
+<br />
+
+<div align="center">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/statistics/github-stats-static.png" />
+  <img src="assets/statistics/github-stats-animated.svg" alt="Verified GitHub Analytics Snapshot for Deepaksuiwal" width="100%" />
+</picture>
+</div>
+
+<br />
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/statistics/stats-overview-dark.svg" />
-    <img src="assets/statistics/stats-overview-light.svg" alt="GitHub Stats Overview for Deepaksuiwal" width="405" />
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/statistics/cards/github-overview-static.svg" />
+    <img src="assets/statistics/cards/github-overview.svg" alt="GitHub Overview Metrics for Deepaksuiwal" width="415" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/statistics/top-languages-dark.svg" />
-    <img src="assets/statistics/top-languages-light.svg" alt="Top Programming Languages for Deepaksuiwal" width="405" />
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/statistics/cards/development-streak-static.svg" />
+    <img src="assets/statistics/cards/development-streak.svg" alt="Contribution Streaks and Cadence for Deepaksuiwal" width="415" />
   </picture>
+</p>
+
+<p align="center">
+  <img src="assets/statistics/cards/repository-statistics.svg" alt="Recently Updated Public Repositories for Deepaksuiwal" width="415" />
+  <img src="assets/statistics/cards/recent-activity.svg" alt="Recent Public GitHub Events for Deepaksuiwal" width="415" />
 </p>
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/statistics/activity-calendar-dark.svg" />
-  <img src="assets/statistics/activity-calendar-light.svg" alt="Live Contribution Activity Heatmap for Deepaksuiwal" width="100%" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/statistics/charts/language-distribution-static.svg" />
+  <img src="assets/statistics/charts/language-distribution.svg" alt="Language Distribution Across Public Repositories for Deepaksuiwal" width="100%" />
+</picture>
+</div>
+
+<br />
+
+<div align="center">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/statistics/charts/contribution-activity-static.svg" />
+  <img src="assets/statistics/charts/contribution-activity.svg" alt="12-Month Contribution Calendar Heatmap and Monthly Velocity for Deepaksuiwal" width="100%" />
+</picture>
+</div>
+
+<br />
+
+<div align="center">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/statistics/animations/stats-divider-static.png" />
+  <img src="assets/statistics/animations/stats-divider.svg" alt="Consistent building. Transparent metrics. Real progress. — Synced daily via GitHub Actions" width="100%" />
 </picture>
 </div>
 

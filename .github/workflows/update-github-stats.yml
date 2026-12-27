@@ -2,36 +2,40 @@ name: Update GitHub Statistics
 
 on:
   schedule:
-    - cron: "0 3 * * *"
+    - cron: "15 3 * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
 
+concurrency:
+  group: update-github-stats
+  cancel-in-progress: true
+
 jobs:
-  update-stats:
+  update-github-stats:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Set up Python
-        uses: actions/setup-python@v5
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
         with:
-          python-version: "3.12"
+          node-version: "22"
 
-      - name: Regenerate stats and project cards
+      - name: Generate live GitHub statistics SVGs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USERNAME: ${{ github.repository_owner }}
-        run: python3 scripts/update_stats.py
+        run: node scripts/generate-github-stats.mjs
 
-      - name: Commit updated statistics SVGs if changed
+      - name: Commit updated statistics assets if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/statistics/ assets/projects/
+          git add assets/statistics/
           if ! git diff --staged --quiet; then
-            git commit -m "chore: update live GitHub stats and project cards [skip ci]"
+            git commit -m "chore(stats): update live GitHub statistics [skip ci]"
             git push
           fi

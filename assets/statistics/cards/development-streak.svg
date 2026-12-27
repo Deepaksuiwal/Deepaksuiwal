@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="264" viewBox="0 0 420 264" role="img" aria-label="Contribution Streaks &amp; Cadence for Deepaksuiwal">
+  <rect x="1" y="1" width="418" height="262" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"><animate attributeName="stroke" values="#E2E8F0;#E2E8F0;#2563EB;#E2E8F0" keyTimes="0;0.45;0.75;1" dur="10s" repeatCount="indefinite"/></rect>
+  <rect x="20" y="18" width="38" height="38" rx="10" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.1"/>
+  <g transform="translate(39, 37) scale(0.85)"><path d="M1 -9L-6 1h6l-1 8 7-10h-6l1-8z" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.8" stroke-linejoin="round"/></g>
+  <text x="68" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="800" fill="#0F172A">Contribution Streaks</text>
+  <text x="68" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#64748B">CADENCE &amp; PEAK OUTPUT</text>
+  <rect x="304" y="22" width="96" height="22" rx="11" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1"/>
+  <text x="352" y="37" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#2563EB">SYNC 2026-12-27</text>
+
+  <!-- Ring gauge on left -->
+  <rect x="20" y="76" width="184" height="114" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.1"/>
+  <g transform="translate(74, 133)">
+    <circle r="34" fill="none" stroke="#E2E8F0" stroke-width="7"/>
+    <circle r="34" fill="none" stroke="#2563EB" stroke-width="7" stroke-linecap="round" stroke-dasharray="92.6 213.6" transform="rotate(-90)"/>
+    <text y="5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#0F172A">2</text>
+    <text y="19" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="700" fill="#64748B">DAYS</text>
+  </g>
+  <text x="122" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#0F172A">Current</text>
+  <text x="122" y="139" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#2563EB">Streak</text>
+  <text x="122" y="159" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" fill="#64748B">Active: 13d</text>
+
+  <!-- Right metrics -->
+  <rect x="216" y="76" width="184" height="53" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.1"/>
+  <text x="228" y="94" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#64748B">LONGEST STREAK</text>
+  <text x="228" y="117" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#0F172A">3 Days</text>
+
+  <rect x="216" y="137" width="184" height="53" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.1"/>
+  <text x="228" y="155" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#64748B">PEAK SINGLE DAY</text>
+  <text x="228" y="178" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="800" fill="#0F172A">19 <tspan font-size="11.5" font-weight="600" fill="#475569">(2026-12-27)</tspan></text>
+
+  <rect x="20" y="200" width="380" height="44" rx="10" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1"/>
+  <text x="34" y="227" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#1D4ED8">FOLLOWERS: 0 · FOLLOWING: 0 · ISSUES: 0</text>
+</svg>
