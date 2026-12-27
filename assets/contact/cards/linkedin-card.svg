@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="276" height="132" viewBox="0 0 276 132" role="img" aria-label="LinkedIn — in/deepaksuiwal ↗">
+  <rect x="1" y="1" width="274" height="130" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.4"/>
+  <rect x="1" y="1" width="274" height="4" rx="2" fill="#2563EB" opacity="0.18"/>
+  <g transform="translate(18, 18)"><rect x="0" y="0" width="38" height="38" rx="9" fill="#0A66C2"/><circle cx="11.5" cy="11.5" r="2.2" fill="#FFFFFF"/><rect x="9.6" y="15.8" width="3.8" height="12.6" rx="1" fill="#FFFFFF"/><path d="M16.5 15.8h3.6v1.7c.7-1.1 2-2 4-2 3.1 0 4.8 2 4.8 5.4v7.5h-3.8v-6.7c0-1.9-.8-3.1-2.4-3.1-1.5 0-2.4 1.1-2.4 3.1v6.7h-3.8z" fill="#FFFFFF"/></g>
+  <rect x="150" y="20" width="108" height="20" rx="10" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="0.9"/>
+  <text x="204" y="34" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#2563EB">SOCIAL PROFILE</text>
+  <text x="18" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="800" fill="#0F172A">LinkedIn</text>
+  <text x="18" y="99" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#475569">Professional Network</text>
+  <rect x="18" y="108" width="240" height="1" fill="#E2E8F0"/>
+  <text x="18" y="122" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#1D4ED8">in/deepaksuiwal ↗</text>
+</svg>

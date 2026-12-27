@@ -784,38 +784,93 @@ Working independently on AI-powered digital solutions, workflow automation, no-c
 </picture>
 </div>
 
-## 🤝 Connect With Me
+<div align="center">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/contact/animations/contact-header-static.png" />
+  <img src="assets/contact/animations/contact-header.svg" alt="11 / LET'S CONNECT — Let's Build Something Intelligent Together." width="100%" />
+</picture>
+</div>
 
-### Let's Build Something Intelligent Together.
+<br />
 
-I'm open to meaningful AI projects, freelance opportunities, professional collaborations, and business discussions.
+<div align="center">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/contact/cards/collaboration-status-static.png" />
+  <img src="assets/contact/cards/collaboration-status.svg" alt="Available for AI Projects, Freelance Automation, and Business Collaborations — Jaipur, Rajasthan, India" width="100%" />
+</picture>
+</div>
+
+<br />
 
 <p align="center">
   <a href="https://bizvaai.com">
-    <img src="https://img.shields.io/badge/BizvaAi-bizvaai.com-2563EB?style=for-the-badge" alt="BizvaAi Website" />
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/contact/cards/bizvaai-card-static.png" />
+      <img src="assets/contact/cards/bizvaai-card.svg" alt="BizvaAi — AI Company Website (https://bizvaai.com)" width="276" />
+    </picture>
   </a>
   <a href="https://deepaksuiwal.com">
-    <img src="https://img.shields.io/badge/Portfolio-deepaksuiwal.com-0F172A?style=for-the-badge" alt="Personal Portfolio" />
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/contact/cards/portfolio-card-static.png" />
+      <img src="assets/contact/cards/portfolio-card.svg" alt="Deepak Suiwal Personal Website (https://deepaksuiwal.com)" width="276" />
+    </picture>
   </a>
   <a href="https://www.linkedin.com/in/deepaksuiwal/">
-    <img src="https://img.shields.io/badge/LinkedIn-deepaksuiwal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/contact/cards/linkedin-card-static.png" />
+      <img src="assets/contact/cards/linkedin-card.svg" alt="LinkedIn — Deepak Suiwal (https://www.linkedin.com/in/deepaksuiwal/)" width="276" />
+    </picture>
   </a>
   <a href="https://github.com/Deepaksuiwal">
-    <img src="https://img.shields.io/badge/GitHub-Deepaksuiwal-1E293B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/contact/cards/github-card-static.png" />
+      <img src="assets/contact/cards/github-card.svg" alt="GitHub — @Deepaksuiwal (https://github.com/Deepaksuiwal)" width="276" />
+    </picture>
   </a>
   <a href="https://www.instagram.com/deepaksuiwal">
-    <img src="https://img.shields.io/badge/Instagram-@deepaksuiwal-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <a href="https://x.com/thedeepaksuiwal">
-    <img src="https://img.shields.io/badge/X-@thedeepaksuiwal-0F172A?style=for-the-badge&logo=x&logoColor=white" alt="X" />
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/contact/cards/instagram-card-static.png" />
+      <img src="assets/contact/cards/instagram-card.svg" alt="Instagram — @deepaksuiwal (https://www.instagram.com/deepaksuiwal)" width="276" />
+    </picture>
   </a>
   <a href="mailto:contact@deepaksuiwal.com">
-    <img src="https://img.shields.io/badge/Email-contact%40deepaksuiwal.com-1D4ED8?style=for-the-badge&logo=gmail&logoColor=white" alt="Personal Email" />
-  </a>
-  <a href="mailto:info@bizvaai.com">
-    <img src="https://img.shields.io/badge/Business-info%40bizvaai.com-16A34A?style=for-the-badge&logo=gmail&logoColor=white" alt="Business Email" />
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/contact/cards/email-card-static.png" />
+      <img src="assets/contact/cards/email-card.svg" alt="Direct Email — contact@deepaksuiwal.com" width="276" />
+    </picture>
   </a>
 </p>
+
+<div align="center">
+<a href="https://bizvaai.com">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/contact/cta/collaboration-cta-static.png" />
+    <img src="assets/contact/cta/collaboration-cta-animated.svg" alt="Have an idea? Let's build it. Explore BizvaAi (bizvaai.com) or reach out via info@bizvaai.com" width="100%" />
+  </picture>
+</a>
+</div>
+
+<br />
+
+<p align="center">
+  <strong>Direct Channels:</strong>
+  <a href="https://bizvaai.com">BizvaAi (bizvaai.com)</a> ·
+  <a href="https://deepaksuiwal.com">Portfolio (deepaksuiwal.com)</a> ·
+  <a href="https://www.linkedin.com/in/deepaksuiwal/">LinkedIn</a> ·
+  <a href="https://www.instagram.com/deepaksuiwal">Instagram (@deepaksuiwal)</a> ·
+  <a href="https://x.com/thedeepaksuiwal">X (@thedeepaksuiwal)</a> ·
+  <a href="mailto:contact@deepaksuiwal.com">contact@deepaksuiwal.com</a> ·
+  <a href="mailto:info@bizvaai.com">info@bizvaai.com</a>
+</p>
+
+<br />
+
+<div align="center">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/contact/animations/contact-divider-static.png" />
+  <img src="assets/contact/animations/contact-divider.svg" alt="Thoughtful conversations. Practical collaborations. Real impact." width="100%" />
+</picture>
+</div>
 
 <br />
 
