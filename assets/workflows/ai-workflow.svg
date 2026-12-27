@@ -1,0 +1,274 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="650" viewBox="0 0 1400 650" role="img" aria-label="How I Build AI Systems: 6-stage AI automation workflow with supporting AI agent and human-in-the-loop architecture">
+  <defs>
+    <pattern id="wf_dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.35" fill="#E2E8F0"/>
+    </pattern>
+    <filter id="wf_shadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0F172A" flood-opacity="0.05"/>
+    </filter>
+    <linearGradient id="wf_bar_flow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#2563EB" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0"/>
+    </linearGradient>
+    <path id="wf_main_track" d="M 130 168 L 1270 168" fill="none"/>
+    <path id="wf_sub_a_0" d="M 538 254 C 538 298, 138 294, 138 344" fill="none"/>
+    <path id="wf_sub_a_1" d="M 570 254 C 570 298, 322 294, 322 344" fill="none"/>
+    <path id="wf_sub_a_2" d="M 602 254 C 602 298, 506 294, 506 344" fill="none"/>
+    <path id="wf_sub_a_3" d="M 634 254 C 634 298, 690 294, 690 344" fill="none"/>
+    <path id="wf_sub_c_0" d="M 798 254 C 798 298, 902 294, 902 344" fill="none"/>
+    <path id="wf_sub_c_1" d="M 830 254 C 830 298, 1086 294, 1086 344" fill="none"/>
+    <path id="wf_sub_c_2" d="M 1042 254 C 1042 298, 1270 294, 1270 344" fill="none"/>
+  </defs>
+  <rect x="1" y="1" width="1398" height="648" rx="18" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="2" y="54" width="1396" height="594" rx="16" fill="url(#wf_dots)"/>
+  <path d="M 36 278 H 1364" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3 6" opacity="0.7"/>
+  <path d="M 1 19 A 18 18 0 0 1 19 1 H 1381 A 18 18 0 0 1 1399 19 V 54 H 1 Z" fill="#FFFFFF"/>
+  <line x1="1" y1="54" x2="1399" y2="54" stroke="#E2E8F0" stroke-width="1.2"/>
+  <rect x="28" y="13" width="28" height="28" rx="8" fill="#FFF1F2" stroke="#FECDD3" stroke-width="1"/>
+  <g transform="translate(42, 27) scale(0.78)"><circle cx="-7" cy="-5" r="2.8" fill="#FFF1F2" stroke="#EA4B71" stroke-width="1.75"/><circle cx="-7" cy="5" r="2.8" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.75"/><circle cx="7" cy="0" r="3" fill="#FFF1F2" stroke="#EA4B71" stroke-width="1.75"/><path d="M-4 -5h4.2c1.8 0 2.5 1.8 3.8 4.2M-4 5h4.2c1.8 0 2.5-1.8 3.8-4.2" fill="none" stroke="#2563EB" stroke-width="1.6" stroke-linecap="round"/></g>
+  <text x="68" y="32" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#0F172A" letter-spacing="-0.2">AI Automation System Blueprint</text>
+  <rect x="314" y="16" width="250" height="22" rx="11" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1"/>
+  <text x="439" y="31" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#2563EB" letter-spacing="0.6">ILLUSTRATIVE ARCHITECTURE · BIZVAAI</text>
+  <line x1="896" y1="27" x2="922" y2="27" stroke="#2563EB" stroke-width="2.2" stroke-linecap="round"/>
+  <text x="930" y="31" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569">Primary Flow</text>
+  <line x1="1028" y1="27" x2="1054" y2="27" stroke="#2563EB" stroke-width="1.8" stroke-dasharray="4 3" stroke-linecap="round"/>
+  <text x="1062" y="31" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569">Agent &amp; Logic Nodes</text>
+  <circle cx="1212" cy="27" r="4.5" fill="#16A34A"/>
+  <text x="1224" y="31" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569">Human Gate / Output</text>
+  <rect x="36" y="302" width="746" height="218" rx="16" fill="#FFFFFF" fill-opacity="0.72" stroke="#BFDBFE" stroke-width="1.3" stroke-dasharray="5 4"/>
+  <rect x="52" y="314" width="234" height="20" rx="10" fill="#EFF6FF"/>
+  <text x="169" y="328" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="700" fill="#2563EB" letter-spacing="0.6">AI AGENT SUB-NODES (ILLUSTRATIVE)</text>
+  <rect x="800" y="302" width="564" height="218" rx="16" fill="#FFFFFF" fill-opacity="0.72" stroke="#E2E8F0" stroke-width="1.3" stroke-dasharray="5 4"/>
+  <rect x="816" y="314" width="272" height="20" rx="10" fill="#F1F5F9"/>
+  <text x="952" y="328" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="700" fill="#475569" letter-spacing="0.6">ORCHESTRATION &amp; SAFETY CONTROLS</text>
+  <use href="#wf_sub_a_0" stroke="#BFDBFE" stroke-width="1.75" stroke-dasharray="4 3"/>
+  <use href="#wf_sub_a_1" stroke="#BFDBFE" stroke-width="1.75" stroke-dasharray="4 3"/>
+  <use href="#wf_sub_a_2" stroke="#BFDBFE" stroke-width="1.75" stroke-dasharray="4 3"/>
+  <use href="#wf_sub_a_3" stroke="#BFDBFE" stroke-width="1.75" stroke-dasharray="4 3"/>
+  <use href="#wf_sub_c_0" stroke="#BFDBFE" stroke-width="1.75" stroke-dasharray="4 3"/>
+  <use href="#wf_sub_c_1" stroke="#BBF7D0" stroke-width="1.75" stroke-dasharray="4 3"/>
+  <use href="#wf_sub_c_2" stroke="#BFDBFE" stroke-width="1.75" stroke-dasharray="4 3"/>
+  <line x1="228" y1="168" x2="255" y2="168" stroke="#BFDBFE" stroke-width="2.4"/>
+  <path d="M 250 163 L 257 168 L 250 173" fill="none" stroke="#2563EB" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="456" y1="168" x2="483" y2="168" stroke="#BFDBFE" stroke-width="2.4"/>
+  <path d="M 478 163 L 485 168 L 478 173" fill="none" stroke="#2563EB" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="684" y1="168" x2="711" y2="168" stroke="#BFDBFE" stroke-width="2.4"/>
+  <path d="M 706 163 L 713 168 L 706 173" fill="none" stroke="#2563EB" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="912" y1="168" x2="939" y2="168" stroke="#BFDBFE" stroke-width="2.4"/>
+  <path d="M 934 163 L 941 168 L 934 173" fill="none" stroke="#2563EB" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="1140" y1="168" x2="1167" y2="168" stroke="#BFDBFE" stroke-width="2.4"/>
+  <path d="M 1162 163 L 1169 168 L 1162 173" fill="none" stroke="#2563EB" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(36, 82)">
+    <rect x="0" y="0" width="188" height="172" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.6" filter="url(#wf_shadow)">
+    </rect>
+    <rect x="14" y="14" width="112" height="20" rx="6" fill="#F1F5F9"/>
+    <text x="22" y="27.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#64748B" letter-spacing="0.4">NODE 01</text>
+    <circle cx="168" cy="24" r="3.5" fill="#E2E8F0">
+    </circle>
+    <rect x="14" y="44" width="38" height="38" rx="10" fill="#EFF6FF"/>
+    <g transform="translate(33, 63)"><rect x="-8.5" y="-10.5" width="17" height="21" rx="3" fill="none" stroke="#2563EB" stroke-width="1.75"/><path d="M-4.5 -4.5h9M-4.5 0.5h9M-4.5 5.5h5.5" stroke="#2563EB" stroke-width="1.65" stroke-linecap="round"/><circle cx="4.8" cy="5.5" r="1.4" fill="#2563EB"/></g>
+    <text x="14" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#0F172A" letter-spacing="-0.2">Business Requirement</text>
+    <text x="14" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#475569">Identify goals, workflows &amp;</text>
+    <text x="14" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#475569">practical automation</text>
+    <text x="14" y="154" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#475569">opportunities.</text>
+    <circle cx="188" cy="86" r="4.2" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.6"/>
+  </g>
+  <g transform="translate(264, 82)">
+    <rect x="0" y="0" width="188" height="172" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.6" filter="url(#wf_shadow)">
+    </rect>
+    <rect x="14" y="14" width="112" height="20" rx="6" fill="#F1F5F9"/>
+    <text x="22" y="27.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#64748B" letter-spacing="0.4">NODE 02</text>
+    <circle cx="168" cy="24" r="3.5" fill="#E2E8F0">
+    </circle>
+    <rect x="14" y="44" width="38" height="38" rx="10" fill="#EFF6FF"/>
+    <g transform="translate(33, 63)"><path d="M1.5 -10.5L-7.5 1h6.5l-1 9.5L7.5 -1h-6.5z" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.7" stroke-linejoin="round"/></g>
+    <text x="14" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#0F172A" letter-spacing="-0.2">Data &amp; Triggers</text>
+    <text x="14" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#475569">Capture inputs via forms,</text>
+    <text x="14" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#475569">webhooks, APIs, schedules</text>
+    <text x="14" y="154" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#475569">&amp; business events.</text>
+    <circle cx="0" cy="86" r="4.2" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.6"/>
+    <circle cx="188" cy="86" r="4.2" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.6"/>
+  </g>
+  <g transform="translate(492, 82)">
+    <rect x="0" y="0" width="188" height="172" rx="14" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.6" filter="url(#wf_shadow)">
+    </rect>
+    <rect x="16" y="0" width="156" height="3" rx="1.5" fill="#2563EB"/>
+    <rect x="14" y="14" width="112" height="20" rx="6" fill="#EFF6FF"/>
+    <text x="22" y="27.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#2563EB" letter-spacing="0.4">NODE 03 · CORE</text>
+    <circle cx="168" cy="24" r="3.5" fill="#E2E8F0">
+    </circle>
+    <rect x="14" y="44" width="38" height="38" rx="10" fill="#EFF6FF"/>
+    <g transform="translate(33, 63)"><circle cx="0" cy="0" r="10.5" fill="none" stroke="#93C5FD" stroke-width="1.2" stroke-dasharray="3 2"></circle><circle cx="0" cy="0" r="6.8" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.75"/><circle cx="0" cy="0" r="2.7" fill="#2563EB"/><path d="M0 -11.5v2.8M0 8.7v2.8M-11.5 0h2.8M8.7 0h2.8" stroke="#2563EB" stroke-width="1.6" stroke-linecap="round"/></g>
+    <text x="14" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#0F172A" letter-spacing="-0.2">AI Agent</text>
+    <text x="14" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#475569">Understand context, reason</text>
+    <text x="14" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#475569">over inputs &amp; propose</text>
+    <text x="14" y="154" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#475569">intelligent actions.</text>
+    <circle cx="0" cy="86" r="4.2" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.6"/>
+    <circle cx="188" cy="86" r="4.2" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.6"/>
+    <circle cx="46" cy="172" r="3.6" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.5"/>
+    <circle cx="78" cy="172" r="3.6" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.5"/>
+    <circle cx="110" cy="172" r="3.6" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.5"/>
+    <circle cx="142" cy="172" r="3.6" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.5"/>
+  </g>
+  <g transform="translate(720, 82)">
+    <rect x="0" y="0" width="188" height="172" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.6" filter="url(#wf_shadow)">
+    </rect>
+    <rect x="16" y="0" width="156" height="3" rx="1.5" fill="#EA4B71"/>
+    <rect x="14" y="14" width="112" height="20" rx="6" fill="#F1F5F9"/>
+    <text x="22" y="27.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#EA4B71" letter-spacing="0.4">NODE 04 · n8n</text>
+    <circle cx="168" cy="24" r="3.5" fill="#E2E8F0">
+    </circle>
+    <rect x="14" y="44" width="38" height="38" rx="10" fill="#FFF1F2"/>
+    <g transform="translate(33, 63)"><circle cx="-7" cy="-5" r="2.8" fill="#FFF1F2" stroke="#EA4B71" stroke-width="1.75"/><circle cx="-7" cy="5" r="2.8" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.75"/><circle cx="7" cy="0" r="3" fill="#FFF1F2" stroke="#EA4B71" stroke-width="1.75"/><path d="M-4 -5h4.2c1.8 0 2.5 1.8 3.8 4.2M-4 5h4.2c1.8 0 2.5-1.8 3.8-4.2" fill="none" stroke="#2563EB" stroke-width="1.6" stroke-linecap="round"/></g>
+    <text x="14" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#0F172A" letter-spacing="-0.2">Automation Workflow</text>
+    <text x="14" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#475569">Orchestrate tasks, logic</text>
+    <text x="14" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#475569">branches &amp; AI steps via</text>
+    <text x="14" y="154" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#475569">no-code tools like n8n.</text>
+    <circle cx="0" cy="86" r="4.2" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.6"/>
+    <circle cx="188" cy="86" r="4.2" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.6"/>
+    <circle cx="78" cy="172" r="3.6" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.5"/>
+    <circle cx="110" cy="172" r="3.6" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.5"/>
+  </g>
+  <g transform="translate(948, 82)">
+    <rect x="0" y="0" width="188" height="172" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.6" filter="url(#wf_shadow)">
+    </rect>
+    <rect x="14" y="14" width="112" height="20" rx="6" fill="#F1F5F9"/>
+    <text x="22" y="27.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#64748B" letter-spacing="0.4">NODE 05</text>
+    <circle cx="168" cy="24" r="3.5" fill="#E2E8F0">
+    </circle>
+    <rect x="14" y="44" width="38" height="38" rx="10" fill="#EFF6FF"/>
+    <g transform="translate(33, 63)"><rect x="-10" y="-4.5" width="7.5" height="9" rx="2" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.65"/><rect x="2.5" y="-4.5" width="7.5" height="9" rx="2" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.65"/><path d="M-2.5 0h5" stroke="#2563EB" stroke-width="1.8" stroke-linecap="round"/><circle cx="0" cy="-7.5" r="1.6" fill="#2563EB"/><circle cx="0" cy="7.5" r="1.6" fill="#2563EB"/></g>
+    <text x="14" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#0F172A" letter-spacing="-0.2">Tool Integration</text>
+    <text x="14" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#475569">Connect business apps,</text>
+    <text x="14" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#475569">databases, messaging</text>
+    <text x="14" y="154" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#475569">channels &amp; REST APIs.</text>
+    <circle cx="0" cy="86" r="4.2" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.6"/>
+    <circle cx="188" cy="86" r="4.2" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.6"/>
+    <circle cx="94" cy="172" r="3.6" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.5"/>
+  </g>
+  <g transform="translate(1176, 82)">
+    <rect x="0" y="0" width="188" height="172" rx="14" fill="#FFFFFF" stroke="#BBF7D0" stroke-width="1.6" filter="url(#wf_shadow)">
+    </rect>
+    <rect x="16" y="0" width="156" height="3" rx="1.5" fill="#16A34A"/>
+    <rect x="14" y="14" width="112" height="20" rx="6" fill="#F0FDF4"/>
+    <text x="22" y="27.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#16A34A" letter-spacing="0.4">NODE 06 · OUTPUT</text>
+    <circle cx="168" cy="24" r="3.5" fill="#E2E8F0">
+    </circle>
+    <rect x="14" y="44" width="38" height="38" rx="10" fill="#F0FDF4"/>
+    <g transform="translate(33, 63)"><circle cx="0" cy="0" r="9.8" fill="#F0FDF4" stroke="#16A34A" stroke-width="1.75"/><path d="M-4.5 0.5l3 3.2 6.2-6.8" fill="none" stroke="#16A34A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <text x="14" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#0F172A" letter-spacing="-0.2">Business Output</text>
+    <text x="14" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#475569">Deliver answers, updates,</text>
+    <text x="14" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#475569">notifications &amp; actionable</text>
+    <text x="14" y="154" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#475569">business results.</text>
+    <circle cx="0" cy="86" r="4.2" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.6"/>
+  </g>
+  <g transform="translate(52, 344)">
+    <rect x="0" y="0" width="172" height="156" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.4" filter="url(#wf_shadow)">
+    </rect>
+    <circle cx="86" cy="0" r="3.6" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.5"/>
+    <rect x="14" y="16" width="34" height="34" rx="9" fill="#EFF6FF"/>
+    <g transform="translate(31, 33) scale(0.9)"><path d="M0 -10l2.2 5.8L8 -2l-5.8 2.2L0 6l-2.2-5.8L-8 -2l5.8-2.2z" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.6" stroke-linejoin="round"/><circle cx="7" cy="6.5" r="2.2" fill="#2563EB"/></g>
+    <rect x="56" y="24" width="96" height="18" rx="5" fill="#F1F5F9"/>
+    <text x="104" y="36.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.2" font-weight="700" fill="#64748B">AGENT NODE</text>
+    <text x="14" y="74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A" letter-spacing="-0.15">AI Language Model</text>
+    <text x="14" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#475569">Context reasoning &amp;</text>
+    <text x="14" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#475569">structured decisions.</text>
+    <rect x="14" y="132" width="144" height="12" rx="4" fill="#F8FAFC"/>
+    <text x="20" y="141" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.8" font-weight="600" fill="#2563EB">Connected to AI Agent</text>
+  </g>
+  <g transform="translate(236, 344)">
+    <rect x="0" y="0" width="172" height="156" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.4" filter="url(#wf_shadow)">
+    </rect>
+    <circle cx="86" cy="0" r="3.6" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.5"/>
+    <rect x="14" y="16" width="34" height="34" rx="9" fill="#EFF6FF"/>
+    <g transform="translate(31, 33) scale(0.9)"><path d="M-9 -7.5h7.5a2 2 0 0 1 1.5 1v14.5a2 2 0 0 0-1.5-1H-9z" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 -7.5H1.5a2 2 0 0 0-1.5 1v14.5a2 2 0 0 1 1.5-1H9z" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.6" stroke-linejoin="round"/></g>
+    <rect x="56" y="24" width="96" height="18" rx="5" fill="#F1F5F9"/>
+    <text x="104" y="36.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.2" font-weight="700" fill="#64748B">AGENT NODE</text>
+    <text x="14" y="74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A" letter-spacing="-0.15">Knowledge Base</text>
+    <text x="14" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#475569">Verified documents,</text>
+    <text x="14" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#475569">SOPs &amp; business FAQs.</text>
+    <rect x="14" y="132" width="144" height="12" rx="4" fill="#F8FAFC"/>
+    <text x="20" y="141" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.8" font-weight="600" fill="#2563EB">Connected to AI Agent</text>
+  </g>
+  <g transform="translate(420, 344)">
+    <rect x="0" y="0" width="172" height="156" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.4" filter="url(#wf_shadow)">
+    </rect>
+    <circle cx="86" cy="0" r="3.6" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.5"/>
+    <rect x="14" y="16" width="34" height="34" rx="9" fill="#EFF6FF"/>
+    <g transform="translate(31, 33) scale(0.9)"><ellipse cx="0" cy="-6" rx="8.5" ry="3" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.6"/><path d="M-8.5 -6v12c0 1.7 3.8 3 8.5 3s8.5-1.3 8.5-3V-6" fill="none" stroke="#2563EB" stroke-width="1.6"/><path d="M-8.5 0c0 1.7 3.8 3 8.5 3s8.5-1.3 8.5-3" fill="none" stroke="#2563EB" stroke-width="1.5"/></g>
+    <rect x="56" y="24" width="96" height="18" rx="5" fill="#F1F5F9"/>
+    <text x="104" y="36.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.2" font-weight="700" fill="#64748B">AGENT NODE</text>
+    <text x="14" y="74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A" letter-spacing="-0.15">Memory &amp; Context</text>
+    <text x="14" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#475569">Session continuity &amp;</text>
+    <text x="14" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#475569">conversation history.</text>
+    <rect x="14" y="132" width="144" height="12" rx="4" fill="#F8FAFC"/>
+    <text x="20" y="141" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.8" font-weight="600" fill="#2563EB">Connected to AI Agent</text>
+  </g>
+  <g transform="translate(604, 344)">
+    <rect x="0" y="0" width="172" height="156" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.4" filter="url(#wf_shadow)">
+    </rect>
+    <circle cx="86" cy="0" r="3.6" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.5"/>
+    <rect x="14" y="16" width="34" height="34" rx="9" fill="#EFF6FF"/>
+    <g transform="translate(31, 33) scale(0.9)"><path d="M6.5 -6.5a4.5 4.5 0 0 0-6 5.6L-7.2 6.8a1.8 1.8 0 0 0 2.5 2.5L3 1.6a4.5 4.5 0 0 0 5.6-6l-2.6 2.6-2.1-.6-.6-2.1z" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.6" stroke-linejoin="round"/></g>
+    <rect x="56" y="24" width="96" height="18" rx="5" fill="#F1F5F9"/>
+    <text x="104" y="36.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.2" font-weight="700" fill="#64748B">AGENT NODE</text>
+    <text x="14" y="74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A" letter-spacing="-0.15">Business Tools</text>
+    <text x="14" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#475569">Callable actions,</text>
+    <text x="14" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#475569">queries &amp; webhooks.</text>
+    <rect x="14" y="132" width="144" height="12" rx="4" fill="#F8FAFC"/>
+    <text x="20" y="141" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.8" font-weight="600" fill="#2563EB">Connected to AI Agent</text>
+  </g>
+  <g transform="translate(816, 344)">
+    <rect x="0" y="0" width="172" height="156" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.4" filter="url(#wf_shadow)">
+    </rect>
+    <circle cx="86" cy="0" r="3.6" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.5"/>
+    <rect x="14" y="16" width="34" height="34" rx="9" fill="#EFF6FF"/>
+    <g transform="translate(31, 33) scale(0.9)"><path d="M-8 0h5.5l4-5.5H8M-2.5 0l4 5.5H8" fill="none" stroke="#2563EB" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-8" cy="0" r="2" fill="#2563EB"/><circle cx="8" cy="-5.5" r="2" fill="#2563EB"/><circle cx="8" cy="5.5" r="2" fill="#16A34A"/></g>
+    <rect x="56" y="24" width="100" height="18" rx="5" fill="#F1F5F9"/>
+    <text x="106" y="36.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.2" font-weight="700" fill="#64748B">CONTROL NODE</text>
+    <text x="14" y="74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A" letter-spacing="-0.15">Conditional Logic</text>
+    <text x="14" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#475569">Branch routing, checks</text>
+    <text x="14" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#475569">&amp; escalation rules.</text>
+    <rect x="14" y="132" width="144" height="12" rx="4" fill="#F8FAFC"/>
+    <text x="20" y="141" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.8" font-weight="600" fill="#64748B">Workflow Guardrail</text>
+  </g>
+  <g transform="translate(1000, 344)">
+    <rect x="0" y="0" width="172" height="156" rx="12" fill="#FFFFFF" stroke="#BBF7D0" stroke-width="1.4" filter="url(#wf_shadow)">
+    </rect>
+    <circle cx="86" cy="0" r="3.6" fill="#FFFFFF" stroke="#16A34A" stroke-width="1.5"/>
+    <rect x="14" y="16" width="34" height="34" rx="9" fill="#F0FDF4"/>
+    <g transform="translate(31, 33) scale(0.9)"><path d="M0 -10L8 -6.5v5.8c0 4.8-3.4 8.7-8 10.2-4.6-1.5-8-5.4-8-10.2v-5.8z" fill="#F0FDF4" stroke="#16A34A" stroke-width="1.65" stroke-linejoin="round"/><path d="M-3.5 0.5l2.3 2.5 4.8-5" fill="none" stroke="#16A34A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <rect x="56" y="24" width="100" height="18" rx="5" fill="#F0FDF4"/>
+    <text x="106" y="36.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.2" font-weight="700" fill="#16A34A">APPROVAL GATE</text>
+    <text x="14" y="74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A" letter-spacing="-0.15">Human Approval</text>
+    <text x="14" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#475569">Required gate before</text>
+    <text x="14" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#475569">sensitive actions.</text>
+    <rect x="14" y="132" width="144" height="12" rx="4" fill="#F0FDF4"/>
+    <text x="20" y="141" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.8" font-weight="600" fill="#16A34A">Sensitive Actions Only</text>
+  </g>
+  <g transform="translate(1184, 344)">
+    <rect x="0" y="0" width="172" height="156" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.4" filter="url(#wf_shadow)">
+    </rect>
+    <circle cx="86" cy="0" r="3.6" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.5"/>
+    <rect x="14" y="16" width="34" height="34" rx="9" fill="#EFF6FF"/>
+    <g transform="translate(31, 33) scale(0.9)"><path d="M-6.5 -3.5A7.5 7.5 0 1 1 -5 5.5" fill="none" stroke="#2563EB" stroke-width="1.7" stroke-linecap="round"/><path d="M-9.5 -3.5h3.5v-3.5" fill="none" stroke="#2563EB" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M0 -4v4.2M0 3.2v0.5" stroke="#2563EB" stroke-width="1.8" stroke-linecap="round"/></g>
+    <rect x="56" y="24" width="100" height="18" rx="5" fill="#F1F5F9"/>
+    <text x="106" y="36.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.2" font-weight="700" fill="#64748B">CONTROL NODE</text>
+    <text x="14" y="74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A" letter-spacing="-0.15">Error Handling</text>
+    <text x="14" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#475569">Retries, safe fallback</text>
+    <text x="14" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#475569">&amp; owner alerts.</text>
+    <rect x="14" y="132" width="144" height="12" rx="4" fill="#F8FAFC"/>
+    <text x="20" y="141" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.8" font-weight="600" fill="#64748B">Workflow Guardrail</text>
+  </g>
+  <rect x="36" y="544" width="1328" height="76" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
+  <rect x="56" y="562" width="330" height="22" rx="11" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1"/>
+  <text x="221" y="576.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="700" fill="#2563EB">ILLUSTRATIVE BLUEPRINT · NOT LIVE TELEMETRY</text>
+  <text x="56" y="604" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#475569">Designed to show how inputs, AI reasoning, n8n workflows, tools, and human approval connect reliably.</text>
+  <rect x="790" y="566" width="152" height="32" rx="9" fill="#EFF6FF"/>
+  <text x="866" y="586" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#2563EB">Context-Grounded AI</text>
+  <rect x="954" y="566" width="146" height="32" rx="9" fill="#FFF1F2"/>
+  <text x="1027" y="586" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#EA4B71">n8n Orchestration</text>
+  <rect x="1112" y="566" width="152" height="32" rx="9" fill="#F0FDF4"/>
+  <text x="1188" y="586" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#16A34A">Human-in-the-Loop</text>
+</svg>

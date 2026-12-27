@@ -200,14 +200,65 @@ My focus is on building practical AI solutions that create meaningful business v
 </picture>
 </div>
 
-## 🔄 How I Build AI Systems
+<div align="center">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/workflows/workflow-header-static.png" />
+  <img src="assets/workflows/workflow-header.svg" alt="04 / AUTOMATION ARCHITECTURE — How I Build AI Systems: From business requirements to intelligent automation." width="100%" />
+</picture>
+</div>
+
+<br />
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/animations/ai-workflow-dark.svg" />
-  <img src="assets/animations/ai-workflow-light.svg" alt="How I Build AI Systems: Business Requirement → Data & Triggers → AI Agent → Automation Workflow → Tool Integration → Business Output" width="100%" />
+  <source media="(max-width: 720px) and (prefers-reduced-motion: reduce)" srcset="assets/workflows/ai-workflow-mobile-static.png" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/workflows/ai-workflow-static.png" />
+  <source media="(max-width: 720px)" srcset="assets/workflows/ai-workflow-mobile.svg" />
+  <img src="assets/workflows/ai-workflow-animated.svg" alt="How I Build AI Systems (Illustrative Architecture): Business Requirement → Data &amp; Triggers → AI Agent → Automation Workflow → Tool Integration → Business Output, supported by AI Language Model, Knowledge Base, Memory &amp; Context, Business Tools, Conditional Logic, Human Approval, and Error Handling." width="100%" />
 </picture>
 </div>
+
+<br />
+
+<div align="center">
+<picture>
+  <source media="(max-width: 720px) and (prefers-reduced-motion: reduce)" srcset="assets/workflows/lead-automation-example-mobile-static.png" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/workflows/lead-automation-example-static.png" />
+  <source media="(max-width: 720px)" srcset="assets/workflows/lead-automation-example-mobile.svg" />
+  <img src="assets/workflows/lead-automation-example.svg" alt="Example Business Automation (Conceptual Blueprint): Incoming Lead → AI Qualification → CRM Update → Personalized Follow-Up → Human Review When Required" width="100%" />
+</picture>
+</div>
+
+<br />
+
+<div align="center">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/workflows/workflow-footer-static.png" />
+  <img src="assets/workflows/workflow-footer.svg" alt="Think intelligently. Connect seamlessly. Automate efficiently. Powered by BizvaAi — AI Company." width="100%" />
+</picture>
+</div>
+
+<details>
+<summary>View full automation architecture breakdown (Illustrative Blueprint)</summary>
+
+#### Core Six-Stage AI Automation Architecture
+
+| Stage | Node | Role in System |
+| :--- | :--- | :--- |
+| **Node 01** | **Business Requirement** | Identify business goals, workflow bottlenecks, and practical automation opportunities. |
+| **Node 02** | **Data &amp; Triggers** | Capture relevant inputs via forms, webhooks, APIs, schedules, and business events. |
+| **Node 03** | **AI Agent** | Understand context, reason over information, and propose intelligent next actions. |
+| **Node 04** | **Automation Workflow** | Orchestrate tasks, conditional branches, and AI steps using tools such as **n8n**. |
+| **Node 05** | **Tool Integration** | Connect business apps, databases, communication channels, and APIs cleanly. |
+| **Node 06** | **Business Output** | Deliver reliable responses, automated tasks, organized records, and notifications. |
+
+#### Illustrative Supporting Sub-Nodes &amp; Safety Controls
+
+- **AI Agent Sub-Nodes:** `AI Language Model`, `Knowledge Base`, `Memory & Context`, `Business Tools`
+- **Orchestration &amp; Governance:** `Conditional Logic`, `Human Approval` *(required gate for sensitive or consequential business actions)*, `Error Handling`
+- **Example Lead Management Flow *(Conceptual Blueprint)*:** `Incoming Lead` → `AI Qualification` → `CRM Update` → `Personalized Follow-Up` → `Human Review When Required`
+
+</details>
 
 <div align="center">
 <picture>
