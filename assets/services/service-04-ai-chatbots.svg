@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="280" viewBox="0 0 600 280" role="img" aria-label="AI Chatbots — Build intelligent conversational assistants for websites, customer communication, and business support.">
+  <defs>
+    <filter id="srvCard4_shadow" x="-6%" y="-6%" width="112%" height="118%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0F172A" flood-opacity="0.045"/>
+    </filter>
+    <clipPath id="srvCard4_clip">
+      <rect x="8" y="8" width="584" height="264" rx="20"/>
+    </clipPath>
+  </defs>
+
+  <g filter="url(#srvCard4_shadow)">
+    <g clip-path="url(#srvCard4_clip)">
+      <rect x="8" y="8" width="584" height="264" rx="20" fill="#FFFFFF">
+        <animate attributeName="fill" values="#FFFFFF;#FFFFFF;#F8FAFC;#FFFFFF;#FFFFFF" keyTimes="0;0.3750;0.4313;0.5000;1" dur="10.0s" repeatCount="indefinite"/>
+      </rect>
+
+      <!-- Soft-blue rounded icon container -->
+      <rect x="36" y="34" width="62" height="62" rx="16" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.2"/>
+      <g transform="translate(67, 65)">
+        <path d="M13 -2c0 6.2-5.8 11.2-13 11.2-2.2 0-4.3-.5-6.1-1.3L-13 11l2.2-5.3C-12.2 3.6-13 1-13 -2c0-6.2 5.8-11.2 13-11.2S13 -8.2 13 -2z" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.9" stroke-linejoin="round"/>
+    <circle cx="-5.5" cy="-2" r="1.9" fill="#2563EB">
+      <animate attributeName="opacity" values="0.3;1;0.3;0.3" keyTimes="0;0.25;0.5;1" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="-2" r="1.9" fill="#2563EB">
+      <animate attributeName="opacity" values="0.3;0.3;1;0.3" keyTimes="0;0.25;0.55;1" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="5.5" cy="-2" r="1.9" fill="#2563EB">
+      <animate attributeName="opacity" values="0.3;0.3;0.3;1" keyTimes="0;0.45;0.75;1" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+      </g>
+
+      <!-- Subtle card index pill -->
+      <rect x="486" y="38" width="78" height="26" rx="13" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="525" y="55" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#64748B" letter-spacing="0.6">CARD 04</text>
+
+      <!-- Bold navy heading + minimal royal-blue accent line -->
+      <text x="36" y="132" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="23.5" font-weight="800" fill="#0F172A" letter-spacing="-0.4">AI Chatbots</text>
+      <rect x="36" y="147" width="46" height="3.2" rx="1.6" fill="#2563EB"/>
+
+      <!-- Concise readable description -->
+      <text x="36" y="186" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="400" fill="#475569">Build intelligent conversational assistants</text><text x="36" y="211" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="400" fill="#475569">for websites, customer communication, and</text><text x="36" y="236" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="400" fill="#475569">business support.</text>
+    </g>
+
+    <rect x="8" y="8" width="584" height="264" rx="20" fill="none" stroke="#E2E8F0" stroke-width="1.5">
+      <animate attributeName="stroke" values="#E2E8F0;#E2E8F0;#93B4F8;#E2E8F0;#E2E8F0" keyTimes="0;0.3750;0.4313;0.5000;1" dur="10.0s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="280" viewBox="0 0 600 280" role="img" aria-label="AI Agent Development — Design intelligent AI agents for customer support, lead qualification, research, sales assistance, and business operations.">
+  <defs>
+    <filter id="srvCard1_shadow" x="-6%" y="-6%" width="112%" height="118%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0F172A" flood-opacity="0.045"/>
+    </filter>
+    <clipPath id="srvCard1_clip">
+      <rect x="8" y="8" width="584" height="264" rx="20"/>
+    </clipPath>
+  </defs>
+
+  <g filter="url(#srvCard1_shadow)">
+    <g clip-path="url(#srvCard1_clip)">
+      <rect x="8" y="8" width="584" height="264" rx="20" fill="#FFFFFF">
+        <animate attributeName="fill" values="#F8FAFC;#F8FAFC;#FFFFFF;#FFFFFF;#F8FAFC" keyTimes="0;0.0563;0.1250;0.96;1" dur="10.0s" repeatCount="indefinite"/>
+      </rect>
+
+      <!-- Soft-blue rounded icon container -->
+      <rect x="36" y="34" width="62" height="62" rx="16" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.2"/>
+      <g transform="translate(67, 65)">
+        <line x1="-11" y1="-9" x2="0" y2="0" stroke="#93B4F8" stroke-width="1.8"/>
+    <line x1="11" y1="-9" x2="0" y2="0" stroke="#93B4F8" stroke-width="1.8"/>
+    <line x1="-11" y1="9" x2="0" y2="0" stroke="#93B4F8" stroke-width="1.8"/>
+    <line x1="11" y1="9" x2="0" y2="0" stroke="#93B4F8" stroke-width="1.8"/>
+    <circle cx="-11" cy="-9" r="3.2" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.8">
+      <animate attributeName="fill" values="#FFFFFF;#2563EB;#FFFFFF;#FFFFFF" keyTimes="0;0.2;0.45;1" dur="8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="11" cy="-9" r="3.2" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.8">
+      <animate attributeName="fill" values="#FFFFFF;#FFFFFF;#2563EB;#FFFFFF" keyTimes="0;0.25;0.5;1" dur="8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="-11" cy="9" r="3.2" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.8">
+      <animate attributeName="fill" values="#FFFFFF;#FFFFFF;#2563EB;#FFFFFF" keyTimes="0;0.5;0.75;1" dur="8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="11" cy="9" r="3.2" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.8">
+      <animate attributeName="fill" values="#FFFFFF;#FFFFFF;#2563EB;#FFFFFF" keyTimes="0;0.7;0.95;1" dur="8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="5.2" fill="#2563EB"/>
+      </g>
+
+      <!-- Subtle card index pill -->
+      <rect x="486" y="38" width="78" height="26" rx="13" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="525" y="55" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#64748B" letter-spacing="0.6">CARD 01</text>
+
+      <!-- Bold navy heading + minimal royal-blue accent line -->
+      <text x="36" y="132" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="23.5" font-weight="800" fill="#0F172A" letter-spacing="-0.4">AI Agent Development</text>
+      <rect x="36" y="147" width="46" height="3.2" rx="1.6" fill="#2563EB"/>
+
+      <!-- Concise readable description -->
+      <text x="36" y="186" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="400" fill="#475569">Design intelligent AI agents for customer</text><text x="36" y="211" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="400" fill="#475569">support, lead qualification, research, sales</text><text x="36" y="236" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="400" fill="#475569">assistance, and business operations.</text>
+    </g>
+
+    <rect x="8" y="8" width="584" height="264" rx="20" fill="none" stroke="#E2E8F0" stroke-width="1.5">
+      <animate attributeName="stroke" values="#93B4F8;#93B4F8;#E2E8F0;#E2E8F0;#93B4F8" keyTimes="0;0.0563;0.1250;0.96;1" dur="10.0s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>

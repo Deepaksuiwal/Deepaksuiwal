@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="280" viewBox="0 0 600 280" role="img" aria-label="Website Development — Build professional, responsive websites and digital experiences using AI-assisted development tools.">
+  <defs>
+    <filter id="srvCard6_shadow" x="-6%" y="-6%" width="112%" height="118%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0F172A" flood-opacity="0.045"/>
+    </filter>
+    <clipPath id="srvCard6_clip">
+      <rect x="8" y="8" width="584" height="264" rx="20"/>
+    </clipPath>
+  </defs>
+
+  <g filter="url(#srvCard6_shadow)">
+    <g clip-path="url(#srvCard6_clip)">
+      <rect x="8" y="8" width="584" height="264" rx="20" fill="#FFFFFF">
+        <animate attributeName="fill" values="#FFFFFF;#FFFFFF;#F8FAFC;#FFFFFF;#FFFFFF" keyTimes="0;0.6250;0.6813;0.7500;1" dur="10.0s" repeatCount="indefinite"/>
+      </rect>
+
+      <!-- Soft-blue rounded icon container -->
+      <rect x="36" y="34" width="62" height="62" rx="16" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.2"/>
+      <g transform="translate(67, 65)">
+        <rect x="-14" y="-11" width="28" height="22" rx="4" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.8"/>
+    <line x1="-14" y1="-4" x2="14" y2="-4" stroke="#2563EB" stroke-width="1.6"/>
+    <circle cx="-9" cy="-7.5" r="1.2" fill="#2563EB"/>
+    <circle cx="-5" cy="-7.5" r="1.2" fill="#93B4F8"/>
+    <rect x="-9" y="0" width="18" height="3" rx="1.5" fill="#E2E8F0"/>
+    <rect x="-9" y="0" width="6" height="3" rx="1.5" fill="#2563EB">
+      <animate attributeName="width" values="4;18;4" dur="5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="-9" y="5.5" width="12" height="2.5" rx="1.25" fill="#93B4F8"/>
+      </g>
+
+      <!-- Subtle card index pill -->
+      <rect x="486" y="38" width="78" height="26" rx="13" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="525" y="55" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#64748B" letter-spacing="0.6">CARD 06</text>
+
+      <!-- Bold navy heading + minimal royal-blue accent line -->
+      <text x="36" y="132" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="23.5" font-weight="800" fill="#0F172A" letter-spacing="-0.4">Website Development</text>
+      <rect x="36" y="147" width="46" height="3.2" rx="1.6" fill="#2563EB"/>
+
+      <!-- Concise readable description -->
+      <text x="36" y="186" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="400" fill="#475569">Build professional, responsive websites and</text><text x="36" y="211" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="400" fill="#475569">digital experiences using AI-assisted</text><text x="36" y="236" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="400" fill="#475569">development tools.</text>
+    </g>
+
+    <rect x="8" y="8" width="584" height="264" rx="20" fill="none" stroke="#E2E8F0" stroke-width="1.5">
+      <animate attributeName="stroke" values="#E2E8F0;#E2E8F0;#93B4F8;#E2E8F0;#E2E8F0" keyTimes="0;0.6250;0.6813;0.7500;1" dur="10.0s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>

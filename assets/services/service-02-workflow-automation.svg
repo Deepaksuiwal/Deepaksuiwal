@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="280" viewBox="0 0 600 280" role="img" aria-label="Workflow Automation — Build connected automation workflows using no-code tools to simplify repetitive tasks and business processes.">
+  <defs>
+    <filter id="srvCard2_shadow" x="-6%" y="-6%" width="112%" height="118%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0F172A" flood-opacity="0.045"/>
+    </filter>
+    <clipPath id="srvCard2_clip">
+      <rect x="8" y="8" width="584" height="264" rx="20"/>
+    </clipPath>
+  </defs>
+
+  <g filter="url(#srvCard2_shadow)">
+    <g clip-path="url(#srvCard2_clip)">
+      <rect x="8" y="8" width="584" height="264" rx="20" fill="#FFFFFF">
+        <animate attributeName="fill" values="#FFFFFF;#FFFFFF;#F8FAFC;#FFFFFF;#FFFFFF" keyTimes="0;0.1250;0.1812;0.2500;1" dur="10.0s" repeatCount="indefinite"/>
+      </rect>
+
+      <!-- Soft-blue rounded icon container -->
+      <rect x="36" y="34" width="62" height="62" rx="16" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.2"/>
+      <g transform="translate(67, 65)">
+        <path id="srv02_path" d="M-12 -8 C -4 -8, -4 0, 0 0 C 4 0, 4 8, 12 8" fill="none" stroke="#93B4F8" stroke-width="1.8"/>
+    <path d="M-12 8 C -4 8, -4 0, 0 0 C 4 0, 4 -8, 12 -8" fill="none" stroke="#E2E8F0" stroke-width="1.6"/>
+    <circle cx="-12" cy="-8" r="3.5" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.8"/>
+    <circle cx="-12" cy="8" r="3.5" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.8"/>
+    <circle cx="12" cy="-8" r="3.5" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.8"/>
+    <circle cx="12" cy="8" r="3.5" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.8"/>
+    <circle cx="0" cy="0" r="3.2" fill="#2563EB"/>
+    <circle r="2.6" fill="#2563EB">
+      <animateMotion dur="4s" repeatCount="indefinite">
+        <mpath href="#srv02_path"/>
+      </animateMotion>
+    </circle>
+      </g>
+
+      <!-- Subtle card index pill -->
+      <rect x="486" y="38" width="78" height="26" rx="13" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="525" y="55" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#64748B" letter-spacing="0.6">CARD 02</text>
+
+      <!-- Bold navy heading + minimal royal-blue accent line -->
+      <text x="36" y="132" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="23.5" font-weight="800" fill="#0F172A" letter-spacing="-0.4">Workflow Automation</text>
+      <rect x="36" y="147" width="46" height="3.2" rx="1.6" fill="#2563EB"/>
+
+      <!-- Concise readable description -->
+      <text x="36" y="186" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="400" fill="#475569">Build connected automation workflows using</text><text x="36" y="211" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="400" fill="#475569">no-code tools to simplify repetitive tasks</text><text x="36" y="236" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="400" fill="#475569">and business processes.</text>
+    </g>
+
+    <rect x="8" y="8" width="584" height="264" rx="20" fill="none" stroke="#E2E8F0" stroke-width="1.5">
+      <animate attributeName="stroke" values="#E2E8F0;#E2E8F0;#93B4F8;#E2E8F0;#E2E8F0" keyTimes="0;0.1250;0.1812;0.2500;1" dur="10.0s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>

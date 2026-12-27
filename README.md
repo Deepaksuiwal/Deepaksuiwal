@@ -64,42 +64,63 @@ My focus is on building practical AI solutions that create meaningful business v
 </picture>
 </div>
 
-## ⚡ What I Do
+<div align="center">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/services/services-header-static.png" />
+  <img src="assets/services/services-header.svg" alt="02 / CORE EXPERTISE — What I Do: Building intelligent solutions for real-world business challenges." width="100%" />
+</picture>
+</div>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/cards/cap-1-dark.svg" />
-    <img src="assets/cards/cap-1-light.svg" alt="AI Agent Development — Design intelligent AI agents for customer support, research, sales, and business operations." width="405" />
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/services/service-01-ai-agents-static.png" />
+    <img src="assets/services/service-01-ai-agents.svg" alt="AI Agent Development — Design intelligent AI agents for customer support, lead qualification, research, sales assistance, and business operations." width="405" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/cards/cap-2-dark.svg" />
-    <img src="assets/cards/cap-2-light.svg" alt="Workflow Automation — Build connected workflows that automate repetitive tasks and simplify business processes." width="405" />
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/services/service-02-workflow-automation-static.png" />
+    <img src="assets/services/service-02-workflow-automation.svg" alt="Workflow Automation — Build connected automation workflows using no-code tools to simplify repetitive tasks and business processes." width="405" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/cards/cap-3-dark.svg" />
-    <img src="assets/cards/cap-3-light.svg" alt="No-Code Development — Create functional applications, internal tools, and digital products using modern no-code platforms." width="405" />
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/services/service-03-nocode-development-static.png" />
+    <img src="assets/services/service-03-nocode-development.svg" alt="No-Code Development — Create functional applications, internal tools, MVPs, and digital products using modern no-code platforms." width="405" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/cards/cap-4-dark.svg" />
-    <img src="assets/cards/cap-4-light.svg" alt="AI Chatbots — Develop intelligent conversational assistants for websites and business communication." width="405" />
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/services/service-04-ai-chatbots-static.png" />
+    <img src="assets/services/service-04-ai-chatbots.svg" alt="AI Chatbots — Build intelligent conversational assistants for websites, customer communication, and business support." width="405" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/cards/cap-5-dark.svg" />
-    <img src="assets/cards/cap-5-light.svg" alt="Business Automation — Connect tools, platforms, and business systems to improve operational efficiency." width="405" />
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/services/service-05-business-automation-static.png" />
+    <img src="assets/services/service-05-business-automation.svg" alt="Business Automation — Connect business tools, platforms, and processes to improve operational efficiency." width="405" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/cards/cap-6-dark.svg" />
-    <img src="assets/cards/cap-6-light.svg" alt="Website Development — Build professional, responsive websites using AI-assisted and modern development tools." width="405" />
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/services/service-06-website-development-static.png" />
+    <img src="assets/services/service-06-website-development.svg" alt="Website Development — Build professional, responsive websites and digital experiences using AI-assisted development tools." width="405" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/cards/cap-7-dark.svg" />
-    <img src="assets/cards/cap-7-light.svg" alt="API & Tool Integration — Connect applications, AI services, webhooks, APIs, and business platforms." width="405" />
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/services/service-07-api-integration-static.png" />
+    <img src="assets/services/service-07-api-integration.svg" alt="API &amp; Tool Integration — Connect AI services, APIs, webhooks, and applications into functional business systems." width="405" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/cards/cap-8-dark.svg" />
-    <img src="assets/cards/cap-8-light.svg" alt="AI Consulting & Implementation — Help businesses identify practical AI opportunities and implement appropriate automation solutions." width="405" />
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/services/service-08-ai-consulting-static.png" />
+    <img src="assets/services/service-08-ai-consulting.svg" alt="AI Consulting &amp; Implementation — Help businesses identify practical AI opportunities and implement appropriate automation solutions." width="405" />
   </picture>
 </p>
+
+<details>
+<summary>View all 8 service capabilities in plain text</summary>
+
+| # | Capability | Description |
+| :-: | :--- | :--- |
+| **01** | **AI Agent Development** | Design intelligent AI agents for customer support, lead qualification, research, sales assistance, and business operations. |
+| **02** | **Workflow Automation** | Build connected automation workflows using no-code tools to simplify repetitive tasks and business processes. |
+| **03** | **No-Code Development** | Create functional applications, internal tools, MVPs, and digital products using modern no-code platforms. |
+| **04** | **AI Chatbots** | Build intelligent conversational assistants for websites, customer communication, and business support. |
+| **05** | **Business Automation** | Connect business tools, platforms, and processes to improve operational efficiency. |
+| **06** | **Website Development** | Build professional, responsive websites and digital experiences using AI-assisted development tools. |
+| **07** | **API & Tool Integration** | Connect AI services, APIs, webhooks, and applications into functional business systems. |
+| **08** | **AI Consulting & Implementation** | Help businesses identify practical AI opportunities and implement appropriate automation solutions. |
+
+</details>
 
 <div align="center">
 <picture>

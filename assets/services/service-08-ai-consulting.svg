@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="280" viewBox="0 0 600 280" role="img" aria-label="AI Consulting &amp; Implementation — Help businesses identify practical AI opportunities and implement appropriate automation solutions.">
+  <defs>
+    <filter id="srvCard8_shadow" x="-6%" y="-6%" width="112%" height="118%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0F172A" flood-opacity="0.045"/>
+    </filter>
+    <clipPath id="srvCard8_clip">
+      <rect x="8" y="8" width="584" height="264" rx="20"/>
+    </clipPath>
+  </defs>
+
+  <g filter="url(#srvCard8_shadow)">
+    <g clip-path="url(#srvCard8_clip)">
+      <rect x="8" y="8" width="584" height="264" rx="20" fill="#FFFFFF">
+        <animate attributeName="fill" values="#FFFFFF;#FFFFFF;#F8FAFC;#FFFFFF;#FFFFFF" keyTimes="0;0.8750;0.9313;1.0000;1" dur="10.0s" repeatCount="indefinite"/>
+      </rect>
+
+      <!-- Soft-blue rounded icon container -->
+      <rect x="36" y="34" width="62" height="62" rx="16" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.2"/>
+      <g transform="translate(67, 65)">
+        <circle cx="0" cy="0" r="12.5" fill="#FFFFFF" stroke="#93B4F8" stroke-width="1.6"/>
+    <polygon points="0,-9 2.4,-2.4 9,0 2.4,2.4 0,9 -2.4,2.4 -9,0 -2.4,-2.4" fill="none" stroke="#2563EB" stroke-width="1.8" stroke-linejoin="round">
+      <animate attributeName="stroke" values="#2563EB;#93B4F8;#2563EB" dur="5s" repeatCount="indefinite"/>
+    </polygon>
+    <circle cx="0" cy="0" r="2.2" fill="#2563EB">
+      <animate attributeName="r" values="2;2.9;2" dur="5s" repeatCount="indefinite"/>
+    </circle>
+      </g>
+
+      <!-- Subtle card index pill -->
+      <rect x="486" y="38" width="78" height="26" rx="13" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="525" y="55" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#64748B" letter-spacing="0.6">CARD 08</text>
+
+      <!-- Bold navy heading + minimal royal-blue accent line -->
+      <text x="36" y="132" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21.5" font-weight="800" fill="#0F172A" letter-spacing="-0.4">AI Consulting &amp; Implementation</text>
+      <rect x="36" y="147" width="46" height="3.2" rx="1.6" fill="#2563EB"/>
+
+      <!-- Concise readable description -->
+      <text x="36" y="186" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="400" fill="#475569">Help businesses identify practical AI</text><text x="36" y="211" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="400" fill="#475569">opportunities and implement appropriate</text><text x="36" y="236" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="400" fill="#475569">automation solutions.</text>
+    </g>
+
+    <rect x="8" y="8" width="584" height="264" rx="20" fill="none" stroke="#E2E8F0" stroke-width="1.5">
+      <animate attributeName="stroke" values="#E2E8F0;#E2E8F0;#93B4F8;#E2E8F0;#E2E8F0" keyTimes="0;0.8750;0.9313;1.0000;1" dur="10.0s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
