@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="AI Automation Workflows (n8n): Sanitized preview of payment invite, Zoho mail digest, and Instagram post-to-story workflows">
+  <defs>
+    <pattern id="p03n8n_dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.15" fill="#E2E8F0"/></pattern>
+    <filter id="p03n8n_sh" x="-8%" y="-8%" width="116%" height="120%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0F172A" flood-opacity="0.05"/></filter>
+
+  </defs>
+  <rect x="1" y="1" width="1198" height="673" rx="20" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.6"/>
+  <rect x="18" y="18" width="1164" height="502" rx="16" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="19" y="19" width="1162" height="500" rx="15" fill="url(#p03n8n_dots)"/>
+  <rect x="42" y="34" width="1116" height="46" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+  <rect x="58" y="46" width="26" height="22" rx="6" fill="#FFF1F2" stroke="#FECDD3" stroke-width="1"/>
+  <circle cx="67" cy="57" r="2.6" fill="#EA4B71"/><circle cx="75" cy="57" r="2.6" fill="#2563EB"/>
+  <text x="96" y="61" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="700" fill="#0F172A">Deepaksuiwal/n8n-workflows</text>
+  <rect x="820" y="45" width="322" height="24" rx="12" fill="#F0FDF4" stroke="#BBF7D0" stroke-width="1"/>
+  <text x="981" y="61" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#16A34A">SANITIZED BLUEPRINTS · NO CREDENTIALS</text>
+  <rect x="42" y="96" width="1116" height="122" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2" filter="url(#p03n8n_sh)"/>
+  <text x="64" y="124" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#0F172A">workflows/telegram-invite-after-payment.json</text>
+  <rect x="1004" y="108" width="136" height="22" rx="11" fill="#EFF6FF"/>
+  <text x="1072" y="123" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#2563EB">Payment Onboarding</text>
+  <path id="p03n8n_tr_0" d="M 155 172 L 1045 172" fill="none"/>
+  <line x1="155" y1="172" x2="1045" y2="172" stroke="#BFDBFE" stroke-width="2.2"/>
+  <circle r="4.5" fill="#2563EB" opacity="0"><animateMotion dur="9.0s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.00;0.30;1" calcMode="linear"><mpath href="#p03n8n_tr_0"/></animateMotion><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.00;0.01;0.29;0.32;1" dur="9.0s" repeatCount="indefinite"/></circle>
+  <rect x="64" y="144" width="186" height="56" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.4">
+    <animate attributeName="stroke" values="#E2E8F0;#E2E8F0;#EA4B71;#EA4B71;#E2E8F0;#E2E8F0" keyTimes="0;0.000;0.010;0.080;0.090;1" dur="9.0s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="82" cy="172" r="4.5" fill="#EA4B71"/>
+  <text x="96" y="177" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Razorpay Webhook</text>
+  <path d="M 268 167 L 275 172 L 268 177" fill="none" stroke="#2563EB" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="286" y="144" width="186" height="56" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.4">
+    <animate attributeName="stroke" values="#E2E8F0;#E2E8F0;#2563EB;#2563EB;#E2E8F0;#E2E8F0" keyTimes="0;0.055;0.065;0.135;0.145;1" dur="9.0s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="304" cy="172" r="4.5" fill="#2563EB"/>
+  <text x="318" y="177" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">IF Captured</text>
+  <path d="M 490 167 L 497 172 L 490 177" fill="none" stroke="#2563EB" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="508" y="144" width="186" height="56" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.4">
+    <animate attributeName="stroke" values="#E2E8F0;#E2E8F0;#2563EB;#2563EB;#E2E8F0;#E2E8F0" keyTimes="0;0.110;0.120;0.190;0.200;1" dur="9.0s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="526" cy="172" r="4.5" fill="#2563EB"/>
+  <text x="540" y="177" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Telegram 48h Link</text>
+  <path d="M 712 167 L 719 172 L 712 177" fill="none" stroke="#2563EB" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="730" y="144" width="186" height="56" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.4">
+    <animate attributeName="stroke" values="#E2E8F0;#E2E8F0;#2563EB;#2563EB;#E2E8F0;#E2E8F0" keyTimes="0;0.165;0.175;0.245;0.255;1" dur="9.0s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="748" cy="172" r="4.5" fill="#2563EB"/>
+  <text x="762" y="177" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Send Invite Email</text>
+  <path d="M 934 167 L 941 172 L 934 177" fill="none" stroke="#2563EB" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="952" y="144" width="186" height="56" rx="10" fill="#F8FAFC" stroke="#BBF7D0" stroke-width="1.4">
+    <animate attributeName="stroke" values="#BBF7D0;#BBF7D0;#16A34A;#16A34A;#BBF7D0;#BBF7D0" keyTimes="0;0.220;0.230;0.300;0.310;1" dur="9.0s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="970" cy="172" r="4.5" fill="#16A34A"/>
+  <text x="984" y="177" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Webhook OK</text>
+  <rect x="42" y="236" width="1116" height="122" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2" filter="url(#p03n8n_sh)"/>
+  <text x="64" y="264" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#0F172A">workflows/zoho-important-mail-digest.json</text>
+  <rect x="1004" y="248" width="136" height="22" rx="11" fill="#EFF6FF"/>
+  <text x="1072" y="263" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#2563EB">Every 8h Digest</text>
+  <path id="p03n8n_tr_1" d="M 155 312 L 1045 312" fill="none"/>
+  <line x1="155" y1="312" x2="1045" y2="312" stroke="#BFDBFE" stroke-width="2.2"/>
+  <circle r="4.5" fill="#2563EB" opacity="0"><animateMotion dur="9.0s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.33;0.63;1" calcMode="linear"><mpath href="#p03n8n_tr_1"/></animateMotion><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.32;0.34;0.62;0.65;1" dur="9.0s" repeatCount="indefinite"/></circle>
+  <rect x="64" y="284" width="186" height="56" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.4">
+    <animate attributeName="stroke" values="#E2E8F0;#E2E8F0;#EA4B71;#EA4B71;#E2E8F0;#E2E8F0" keyTimes="0;0.330;0.340;0.410;0.420;1" dur="9.0s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="82" cy="312" r="4.5" fill="#EA4B71"/>
+  <text x="96" y="317" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Schedule (8h)</text>
+  <path d="M 268 307 L 275 312 L 268 317" fill="none" stroke="#2563EB" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="286" y="284" width="186" height="56" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.4">
+    <animate attributeName="stroke" values="#E2E8F0;#E2E8F0;#2563EB;#2563EB;#E2E8F0;#E2E8F0" keyTimes="0;0.385;0.395;0.465;0.475;1" dur="9.0s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="304" cy="312" r="4.5" fill="#2563EB"/>
+  <text x="318" y="317" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Zoho Search Mail</text>
+  <path d="M 490 307 L 497 312 L 490 317" fill="none" stroke="#2563EB" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="508" y="284" width="186" height="56" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.4">
+    <animate attributeName="stroke" values="#E2E8F0;#E2E8F0;#2563EB;#2563EB;#E2E8F0;#E2E8F0" keyTimes="0;0.440;0.450;0.520;0.530;1" dur="9.0s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="526" cy="312" r="4.5" fill="#2563EB"/>
+  <text x="540" y="317" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Filter Priority</text>
+  <path d="M 712 307 L 719 312 L 712 317" fill="none" stroke="#2563EB" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="730" y="284" width="186" height="56" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.4">
+    <animate attributeName="stroke" values="#E2E8F0;#E2E8F0;#2563EB;#2563EB;#E2E8F0;#E2E8F0" keyTimes="0;0.495;0.505;0.575;0.585;1" dur="9.0s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="748" cy="312" r="4.5" fill="#2563EB"/>
+  <text x="762" y="317" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Format Digest</text>
+  <path d="M 934 307 L 941 312 L 934 317" fill="none" stroke="#2563EB" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="952" y="284" width="186" height="56" rx="10" fill="#F8FAFC" stroke="#BBF7D0" stroke-width="1.4">
+    <animate attributeName="stroke" values="#BBF7D0;#BBF7D0;#16A34A;#16A34A;#BBF7D0;#BBF7D0" keyTimes="0;0.550;0.560;0.630;0.640;1" dur="9.0s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="970" cy="312" r="4.5" fill="#16A34A"/>
+  <text x="984" y="317" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Telegram Alert</text>
+  <rect x="42" y="376" width="1116" height="122" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2" filter="url(#p03n8n_sh)"/>
+  <text x="64" y="404" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#0F172A">workflows/instagram-post-to-story.json</text>
+  <rect x="1004" y="388" width="136" height="22" rx="11" fill="#EFF6FF"/>
+  <text x="1072" y="403" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#2563EB">Every 30m Social</text>
+  <path id="p03n8n_tr_2" d="M 155 452 L 1045 452" fill="none"/>
+  <line x1="155" y1="452" x2="1045" y2="452" stroke="#BFDBFE" stroke-width="2.2"/>
+  <circle r="4.5" fill="#2563EB" opacity="0"><animateMotion dur="9.0s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.66;0.96;1" calcMode="linear"><mpath href="#p03n8n_tr_2"/></animateMotion><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.65;0.67;0.95;0.98;1" dur="9.0s" repeatCount="indefinite"/></circle>
+  <rect x="64" y="424" width="186" height="56" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.4">
+    <animate attributeName="stroke" values="#E2E8F0;#E2E8F0;#EA4B71;#EA4B71;#E2E8F0;#E2E8F0" keyTimes="0;0.660;0.670;0.740;0.750;1" dur="9.0s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="82" cy="452" r="4.5" fill="#EA4B71"/>
+  <text x="96" y="457" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Schedule (30m)</text>
+  <path d="M 268 447 L 275 452 L 268 457" fill="none" stroke="#2563EB" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="286" y="424" width="186" height="56" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.4">
+    <animate attributeName="stroke" values="#E2E8F0;#E2E8F0;#2563EB;#2563EB;#E2E8F0;#E2E8F0" keyTimes="0;0.715;0.725;0.795;0.805;1" dur="9.0s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="304" cy="452" r="4.5" fill="#2563EB"/>
+  <text x="318" y="457" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Get Recent Media</text>
+  <path d="M 490 447 L 497 452 L 490 457" fill="none" stroke="#2563EB" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="508" y="424" width="186" height="56" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.4">
+    <animate attributeName="stroke" values="#E2E8F0;#E2E8F0;#2563EB;#2563EB;#E2E8F0;#E2E8F0" keyTimes="0;0.770;0.780;0.850;0.860;1" dur="9.0s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="526" cy="452" r="4.5" fill="#2563EB"/>
+  <text x="540" y="457" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Pick 2h Post</text>
+  <path d="M 712 447 L 719 452 L 712 457" fill="none" stroke="#2563EB" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="730" y="424" width="186" height="56" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.4">
+    <animate attributeName="stroke" values="#E2E8F0;#E2E8F0;#2563EB;#2563EB;#E2E8F0;#E2E8F0" keyTimes="0;0.825;0.835;0.905;0.915;1" dur="9.0s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="748" cy="452" r="4.5" fill="#2563EB"/>
+  <text x="762" y="457" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Story Container</text>
+  <path d="M 934 447 L 941 452 L 934 457" fill="none" stroke="#2563EB" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="952" y="424" width="186" height="56" rx="10" fill="#F8FAFC" stroke="#BBF7D0" stroke-width="1.4">
+    <animate attributeName="stroke" values="#BBF7D0;#BBF7D0;#16A34A;#16A34A;#BBF7D0;#BBF7D0" keyTimes="0;0.880;0.890;0.960;0.970;1" dur="9.0s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="970" cy="452" r="4.5" fill="#16A34A"/>
+  <text x="984" y="457" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Publish Story</text>
+  <line x1="1" y1="536" x2="1199" y2="536" stroke="#E2E8F0" stroke-width="1.3"/>
+  <rect x="2" y="537" width="1196" height="136" rx="18" fill="#FFFFFF"/>
+  <rect x="2" y="537" width="1196" height="24" fill="#FFFFFF"/>
+  <text x="34" y="567" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#2563EB" letter-spacing="0.8">PROJECT 03 · WORKFLOW AUTOMATION</text>
+  <text x="34" y="601" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#0F172A" letter-spacing="-0.5">AI Automation Workflows</text>
+  <text x="34" y="631" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="500" fill="#475569">Three sanitized, import-ready n8n automation blueprints for payments, mail &amp; Instagram</text>
+  <rect x="1040.5" y="553" width="125.5" height="28" rx="14" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.1"/>
+  <circle cx="1055.5" cy="567" r="4" fill="#2563EB"/>
+  <text x="1065.5" y="571.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#2563EB">Open Source</text>
+  <rect x="1088" y="603" width="78" height="36" rx="10" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1"/>
+  <g transform="translate(1097, 610) scale(0.88)"><g fill="#0F172A"><path d="M12.043 23.968c.479-.004.953-.029 1.426-.094a11.805 11.805 0 003.146-.863 12.404 12.404 0 003.793-2.542 11.977 11.977 0 002.44-3.427 11.794 11.794 0 001.02-3.476c.149-1.16.135-2.346-.045-3.499a11.96 11.96 0 00-.793-2.788 11.197 11.197 0 00-.854-1.617c-1.168-1.837-2.861-3.314-4.81-4.3a12.835 12.835 0 00-2.172-.87h-.005c.119.063.24.132.345.201.12.074.239.146.351.225a8.93 8.93 0 011.559 1.33c1.063 1.145 1.797 2.548 2.218 4.041.284.982.434 1.998.495 3.017.044.743.044 1.491-.047 2.229-.149 1.27-.554 2.51-1.228 3.596a7.475 7.475 0 01-1.903 2.084c-1.244.928-2.877 1.482-4.436 1.114a3.916 3.916 0 01-.748-.258 4.692 4.692 0 01-.779-.45 6.08 6.08 0 01-1.244-1.105 6.507 6.507 0 01-1.049-1.747 7.366 7.366 0 01-.494-2.54c-.03-1.273.225-2.553.854-3.67a6.43 6.43 0 011.663-1.918c.225-.178.464-.333.704-.479l.016-.007a5.121 5.121 0 00-1.441-.12 4.963 4.963 0 00-1.228.24c-.359.12-.704.27-1.019.45a6.146 6.146 0 00-.733.494c-.211.18-.42.36-.615.555-1.123 1.153-1.768 2.682-2.022 4.256-.15.973-.15 1.96-.091 2.95.105 1.395.391 2.787.945 4.062a8.518 8.518 0 001.348 2.173 8.14 8.14 0 003.132 2.23 7.934 7.934 0 002.113.54c.074.015.149.015.209.015zm-2.934-.398a4.102 4.102 0 01-.45-.228 8.5 8.5 0 01-2.038-1.534c-1.094-1.137-1.827-2.566-2.247-4.08a15.184 15.184 0 01-.495-3.172 12.14 12.14 0 01.046-2.082c.135-1.257.495-2.501 1.124-3.58a6.889 6.889 0 011.783-2.053 6.23 6.23 0 011.633-.9 5.363 5.363 0 013.522-.045c.029 0 .029 0 .045.03.015.015.045.015.06.03.045.016.104.045.165.074.239.12.479.271.704.42a6.294 6.294 0 012.097 2.502c.42.914.615 1.934.631 2.938.014 1.079-.18 2.157-.645 3.146a6.42 6.42 0 01-2.638 2.832c.09.03.18.045.271.075.225.044.449.074.688.074 1.468.045 2.892-.66 3.94-1.647.195-.18.375-.375.54-.585.225-.27.435-.54.614-.823.239-.375.435-.75.614-1.154a8.112 8.112 0 00.509-1.664c.196-1.004.211-2.022.149-3.026-.135-2.022-.673-4.045-1.842-5.724a9.054 9.054 0 00-.555-.719 9.868 9.868 0 00-1.063-1.034 8.477 8.477 0 00-1.363-.915 9.927 9.927 0 00-1.692-.598l-.3-.06c-.209-.03-.42-.044-.634-.06a8.453 8.453 0 00-1.015.016c-.704.045-1.412.16-2.112.337C5.799 1.227 2.863 3.566 1.3 6.67A11.834 11.834 0 00.238 9.801a11.81 11.81 0 00-.104 3.775c.12 1.02.374 2.023.778 2.977.227.57.511 1.124.825 1.648 1.094 1.783 2.683 3.236 4.51 4.24.688.39 1.408.69 2.157.944.226.074.45.15.689.21z"/></g></g>
+  <text x="1122" y="625" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">JSON</text>
+  <rect x="969.6" y="603" width="108.39999999999999" height="36" rx="10" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1"/>
+  <g transform="translate(978.6, 610) scale(0.88)"><g fill="none" stroke="#2563EB" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="6" rx="2"/><rect x="3" y="14" width="18" height="6" rx="2"/><circle cx="7" cy="7" r="1" fill="#2563EB"/><circle cx="7" cy="17" r="1" fill="#2563EB"/><path d="M11 7h6M11 17h6"/></g></g>
+  <text x="1003.6" y="625" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">REST APIs</text>
+  <rect x="858.8000000000001" y="603" width="100.8" height="36" rx="10" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1"/>
+  <g transform="translate(867.8000000000001, 610) scale(0.88)"><g fill="none" stroke="#2563EB" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M18 16.98h-5.99c-1.1 0-1.95.94-2.48 1.9A4 4 0 0 1 2 17c.01-.7.2-1.4.57-2"/><path d="m6 17 3.13-5.78c.53-.97.1-2.18-.5-3.1a4 4 0 1 1 6.89-4.06"/><path d="m12 6 3.13 5.73C15.66 12.7 16.9 13 18 13a4 4 0 0 1 0 8"/></g></g>
+  <text x="892.8000000000001" y="625" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">Webhooks</text>
+  <rect x="770.8000000000001" y="603" width="78" height="36" rx="10" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1"/>
+  <g transform="translate(779.8000000000001, 610) scale(0.88)"><g fill="#EA4B71"><path d="M21.4737 5.6842c-1.1772 0-2.1663.8051-2.4468 1.8947h-2.8955c-1.235 0-2.289.893-2.492 2.111l-.1038.623a1.263 1.263 0 0 1-1.246 1.0555H11.289c-.2805-1.0896-1.2696-1.8947-2.4468-1.8947s-2.1663.8051-2.4467 1.8947H4.973c-.2805-1.0896-1.2696-1.8947-2.4468-1.8947C1.1311 9.4737 0 10.6047 0 12s1.131 2.5263 2.5263 2.5263c1.1772 0 2.1663-.8051 2.4468-1.8947h1.4223c.2804 1.0896 1.2696 1.8947 2.4467 1.8947 1.1772 0 2.1663-.8051 2.4468-1.8947h1.0008a1.263 1.263 0 0 1 1.2459 1.0555l.1038.623c.203 1.218 1.257 2.111 2.492 2.111h.3692c.2804 1.0895 1.2696 1.8947 2.4468 1.8947 1.3952 0 2.5263-1.131 2.5263-2.5263s-1.131-2.5263-2.5263-2.5263c-1.1772 0-2.1664.805-2.4468 1.8947h-.3692a1.263 1.263 0 0 1-1.246-1.0555l-.1037-.623A2.52 2.52 0 0 0 13.9607 12a2.52 2.52 0 0 0 .821-1.4794l.1038-.623a1.263 1.263 0 0 1 1.2459-1.0555h2.8955c.2805 1.0896 1.2696 1.8947 2.4468 1.8947 1.3952 0 2.5263-1.131 2.5263-2.5263s-1.131-2.5263-2.5263-2.5263m0 1.2632a1.263 1.263 0 0 1 1.2631 1.2631 1.263 1.263 0 0 1-1.2631 1.2632 1.263 1.263 0 0 1-1.2632-1.2632 1.263 1.263 0 0 1 1.2632-1.2631M2.5263 10.7368A1.263 1.263 0 0 1 3.7895 12a1.263 1.263 0 0 1-1.2632 1.2632A1.263 1.263 0 0 1 1.2632 12a1.263 1.263 0 0 1 1.2631-1.2632m6.3158 0A1.263 1.263 0 0 1 10.1053 12a1.263 1.263 0 0 1-1.2632 1.2632A1.263 1.263 0 0 1 7.579 12a1.263 1.263 0 0 1 1.2632-1.2632m10.1053 3.7895a1.263 1.263 0 0 1 1.2631 1.2632 1.263 1.263 0 0 1-1.2631 1.2631 1.263 1.263 0 0 1-1.2632-1.2631 1.263 1.263 0 0 1 1.2632-1.2632"/></g></g>
+  <text x="804.8000000000001" y="625" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">n8n</text>
+</svg>

@@ -267,60 +267,122 @@ My focus is on building practical AI solutions that create meaningful business v
 </picture>
 </div>
 
-## 📦 Featured Projects
+<div align="center">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/animations/projects-header-static.png" />
+  <img src="assets/projects/animations/projects-header.svg" alt="05 / SELECTED WORK — Featured Projects: Turning ideas into intelligent digital experiences." width="100%" />
+</picture>
+</div>
+
+<br />
 
 <p align="center">
   <a href="https://github.com/Deepaksuiwal/bizvaai-website">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/projects/project-bizvaai-website-dark.svg" />
-      <img src="assets/projects/project-bizvaai-website-light.svg" alt="bizvaai-website — Official BizvaAi company website" width="405" />
-    </picture>
-  </a>
-  <a href="https://github.com/Deepaksuiwal/dpk-assistant">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/projects/project-dpk-assistant-dark.svg" />
-      <img src="assets/projects/project-dpk-assistant-light.svg" alt="dpk-assistant — Knowledge-base grounded AI customer support chatbot" width="405" />
-    </picture>
-  </a>
-  <a href="https://github.com/Deepaksuiwal/n8n-workflows">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/projects/project-n8n-workflows-dark.svg" />
-      <img src="assets/projects/project-n8n-workflows-light.svg" alt="n8n-workflows — Import-ready n8n automation workflows" width="405" />
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/bizvaai/bizvaai-thumbnail.png" />
+      <img src="assets/projects/bizvaai/bizvaai-preview-animated.gif" alt="Project 01 — BizvaAi Website (Live at bizvaai.com): AI Company website showcasing custom AI agents and WhatsApp automation" width="420" />
     </picture>
   </a>
   <a href="https://github.com/Deepaksuiwal/deepaksuiwal-website">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/projects/project-deepaksuiwal-website-dark.svg" />
-      <img src="assets/projects/project-deepaksuiwal-website-light.svg" alt="deepaksuiwal-website — Personal founder website" width="405" />
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/personal-portfolio/portfolio-thumbnail.png" />
+      <img src="assets/projects/personal-portfolio/portfolio-preview-animated.gif" alt="Project 02 — Deepak Suiwal Portfolio (Live at deepaksuiwal.com): Personal Founder &amp; CEO website" width="420" />
     </picture>
   </a>
-  <a href="https://github.com/Deepaksuiwal/deepak-portfolio-motion">
+  <a href="https://github.com/Deepaksuiwal/n8n-workflows">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/projects/project-deepak-portfolio-motion-dark.svg" />
-      <img src="assets/projects/project-deepak-portfolio-motion-light.svg" alt="deepak-portfolio-motion — Interactive motion portfolio" width="405" />
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/automation-workflows/n8n-workflows-thumbnail.png" />
+      <img src="assets/projects/automation-workflows/n8n-workflows-preview-animated.svg" alt="Project 03 — AI Automation Workflows (n8n): Sanitized workflows for payment onboarding, Zoho email digests, and Instagram publishing" width="420" />
+    </picture>
+  </a>
+  <a href="https://github.com/Deepaksuiwal/dpk-assistant">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/ai-assistant/dpk-assistant-thumbnail.png" />
+      <img src="assets/projects/ai-assistant/dpk-assistant-preview-animated.gif" alt="Project 04 — DPK Assistant (In Development): Knowledge-base grounded multilingual AI customer support assistant" width="420" />
+    </picture>
+  </a>
+  <a href="https://github.com/Deepaksuiwal/ai-prompt-library">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/prompt-library/prompt-library-thumbnail.png" />
+      <img src="assets/projects/prompt-library/prompt-library-preview-animated.svg" alt="Project 05 — AI Prompt Library (Open Source): Five plainspoken English and Hinglish creator prompt templates" width="420" />
     </picture>
   </a>
   <a href="https://github.com/Deepaksuiwal/ai-tools-for-creators">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/projects/project-ai-tools-for-creators-dark.svg" />
-      <img src="assets/projects/project-ai-tools-for-creators-light.svg" alt="ai-tools-for-creators — Curated AI and automation tools directory" width="405" />
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/creator-tools/creator-tools-thumbnail.png" />
+      <img src="assets/projects/creator-tools/creator-tools-preview-animated.svg" alt="Project 06 — AI Tools for Creators (Open Source): Curated directory across Voice, Video, Automation, and Analytics" width="420" />
     </picture>
   </a>
 </p>
 
-<details>
-<summary>View quick summary & live links for featured repositories</summary>
+---
 
-| Repository | Category | Stack | Status | Link |
-| :--- | :--- | :--- | :--- | :--- |
-| **[bizvaai-website](https://github.com/Deepaksuiwal/bizvaai-website)** | Website | HTML, CSS, JavaScript | Live | [bizvaai.com](https://bizvaai.com) |
-| **[dpk-assistant](https://github.com/Deepaksuiwal/dpk-assistant)** | AI Assistant | TypeScript, React, Vite, Grok / Gemini | Active | [Repository](https://github.com/Deepaksuiwal/dpk-assistant) |
-| **[n8n-workflows](https://github.com/Deepaksuiwal/n8n-workflows)** | Automation | n8n, JSON, Webhooks, REST APIs | Active | [Repository](https://github.com/Deepaksuiwal/n8n-workflows) |
-| **[deepaksuiwal-website](https://github.com/Deepaksuiwal/deepaksuiwal-website)** | Portfolio | HTML, CSS, JavaScript | Live | [deepaksuiwal.com](https://deepaksuiwal.com) |
-| **[deepak-portfolio-motion](https://github.com/Deepaksuiwal/deepak-portfolio-motion)** | Web Demo | HTML, CSS, JavaScript | Active | [Repository](https://github.com/Deepaksuiwal/deepak-portfolio-motion) |
-| **[ai-tools-for-creators](https://github.com/Deepaksuiwal/ai-tools-for-creators)** | Resources | Markdown, AI Tools | Open Source | [Repository](https://github.com/Deepaksuiwal/ai-tools-for-creators) |
+### Project Breakdown & Verified Links
 
-</details>
+#### 01 · BizvaAi Website &nbsp;|&nbsp; `AI Company Website` &nbsp;|&nbsp; Status: `Live`
+Official website for **BizvaAi** — an AI company building custom AI agents, WhatsApp automation, and fast mobile-first websites for Indian businesses.
+- **Verified Capabilities:** Presents BizvaAi's 8 core automation & agent services, industry use-case demos, and interactive WhatsApp & voice workflow previews
+- **Compliance & Pages:** Dedicated `index.html`, `privacy.html`, `refund.html`, and `terms.html`
+- **Stack:** `HTML` · `CSS` · `JavaScript` · `Responsive Web Design`
+- **Links:** [GitHub Repository](https://github.com/Deepaksuiwal/bizvaai-website) &nbsp;·&nbsp; [Live Website (bizvaai.com)](https://bizvaai.com)
+
+---
+
+#### 02 · Deepak Suiwal Portfolio &nbsp;|&nbsp; `Personal Portfolio` &nbsp;|&nbsp; Status: `Live`
+Founder &amp; CEO personal portfolio showcasing websites, AI agents, and practical automation systems from Jaipur, India.
+- **Verified Capabilities:** Hero & live founder intro, breakdown of 8 automation services, four-step implementation workflow, and published guides
+- **Design & Motion:** Responsive desktop and mobile layout with reveal animations and interactive discovery-call CTA
+- **Stack:** `HTML` · `CSS` · `JavaScript` · `Motion UI`
+- **Links:** [GitHub Repository](https://github.com/Deepaksuiwal/deepaksuiwal-website) &nbsp;·&nbsp; [Live Website (deepaksuiwal.com)](https://deepaksuiwal.com)
+
+---
+
+#### 03 · AI Automation Workflows (`n8n-workflows`) &nbsp;|&nbsp; `Workflow Automation` &nbsp;|&nbsp; Status: `Open Source`
+Sanitized, import-ready n8n `1.x` automation blueprints with all API keys and private account identifiers removed.
+- **Payment Onboarding (`telegram-invite-after-payment.json`):** Razorpay webhook trigger → captured payment verification → single-use 48-hour Telegram invite link → confirmation email
+- **Inbox Triage (`zoho-important-mail-digest.json`):** Scheduled 8-hour Zoho Mail scan → priority keyword filtering → formatted Telegram digest
+- **Content Publishing (`instagram-post-to-story.json`):** 30-minute schedule check → Instagram Graph API media container creation → automated Story publish
+- **Stack:** `n8n` · `Webhooks` · `REST APIs` · `JSON`
+- **Links:** [GitHub Repository](https://github.com/Deepaksuiwal/n8n-workflows)
+
+---
+
+#### 04 · DPK Assistant (`dpk-assistant`) &nbsp;|&nbsp; `AI Assistant` &nbsp;|&nbsp; Status: `In Development`
+Knowledge-base grounded AI customer-support chatbot designed to reply consistently in English, Hindi, and Hinglish.
+- **Knowledge Grounding:** Answers strictly from `knowledge-base.md` and directs unresolved questions cleanly to `contact@aiwithdpk.com`
+- **Multilingual UX:** Detects Hindi, Hinglish, and English inputs with localized error handling and starter prompt chips
+- **Architecture:** Built with TanStack Start/Router, React 19, and Vite frontend alongside Grok (`grok-4`) and Gemini server integrations
+- **Stack:** `TypeScript` · `React` · `Vite` · `Grok` · `Google Gemini`
+- **Links:** [GitHub Repository](https://github.com/Deepaksuiwal/dpk-assistant)
+
+---
+
+#### 05 · AI Prompt Library (`ai-prompt-library`) &nbsp;|&nbsp; `AI Resources` &nbsp;|&nbsp; Status: `Open Source`
+Practical, voice-calibrated prompt templates under `prompts/` written for creators using plainspoken English and Hinglish.
+- **Verified Templates (`5`):** `reel-script-writer.md`, `viral-hook-generator.md`, `caption-writer.md`, `comment-reply-drafts.md`, and `carousel-copy.md`
+- **Editorial Constraints:** Bracketed inputs (`[TOPIC]`, `[COMMENT]`, `[WORD]`), conversational phrasing, and strict anti-hype guardrails
+- **Illustrative Preview:** Thumbnail above visualizes the verified repository directory and rule set
+- **Stack:** `Markdown` · `Prompt Templates` · `GitHub`
+- **Links:** [GitHub Repository](https://github.com/Deepaksuiwal/ai-prompt-library)
+
+---
+
+#### 06 · AI Tools for Creators (`ai-tools-for-creators`) &nbsp;|&nbsp; `AI Tools & Resources` &nbsp;|&nbsp; Status: `Open Source`
+Curated directory documenting verified AI voice, video, automation, and analytics tools used across creator and automation workflows.
+- **Four Categories:** Voice &amp; Audio (`Rumik`, `Cartesia`, `ElevenLabs`, `Deepgram`, `Sarvam`), Video (`HeyGen`, `Runware`), Automation (`n8n`, `Make`, `Gemini`, `Grok`, `Keenable`), and Analytics (`Mixpanel`, `Amplitude`, `Canva`, `Telegram`)
+- **Transparent Reference Notes:** Separates practical workflow roles from current plan/grant context with zero affiliate bias
+- **Stack:** `Markdown` · `n8n` · `Google Gemini` · `GitHub`
+- **Links:** [GitHub Repository](https://github.com/Deepaksuiwal/ai-tools-for-creators)
+
+<br />
+
+<div align="center">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/animations/projects-footer-static.png" />
+  <img src="assets/projects/animations/projects-footer.svg" alt="Built with purpose. Designed for impact." width="100%" />
+</picture>
+</div>
+
 
 <div align="center">
 <picture>
