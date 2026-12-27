@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="128" viewBox="0 0 860 128" role="img" aria-label="10 / CONTRIBUTION ACTIVITY — Every Contribution Counts.">
+  <defs>
+    <linearGradient id="conHead_line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#2563EB" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="conHead_clip"><rect x="24" y="108" width="812" height="3" rx="1.5"/></clipPath>
+  </defs>
+  <rect x="1" y="1" width="858" height="126" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
+  <rect x="24" y="16" width="248" height="24" rx="12" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1"/>
+  <text x="148" y="32" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#2563EB" letter-spacing="0.9">10 / CONTRIBUTION ACTIVITY</text>
+  <text x="24" y="71" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="27" font-weight="800" fill="#0F172A" letter-spacing="-0.6">Every Contribution Counts.</text>
+  <text x="24" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#64748B">Visualizing daily build momentum across real public repositories.</text>
+  <rect x="24" y="108" width="812" height="2.5" rx="1.25" fill="#E2E8F0"/>
+  <rect x="24" y="108" width="184" height="2.5" rx="1.25" fill="#2563EB"/>
+  <g clip-path="url(#conHead_clip)">
+    <rect x="-220" y="107.5" width="240" height="3.5" rx="1.75" fill="url(#conHead_line)">
+      <animate attributeName="x" values="-220;850" dur="9.5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>

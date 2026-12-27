@@ -754,8 +754,26 @@ Working independently on AI-powered digital solutions, workflow automation, no-c
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/animations/snake-dark.svg" />
-  <img src="assets/animations/snake-light.svg" alt="Animated GitHub Contribution Snake for Deepaksuiwal" width="100%" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/contributions/contribution-header-static.png" />
+  <img src="assets/contributions/contribution-header.svg" alt="10 / CONTRIBUTION ACTIVITY — Every Contribution Counts." width="100%" />
+</picture>
+</div>
+
+<br />
+
+<div align="center">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/contributions/contribution-calendar-static.svg" />
+  <img src="assets/contributions/contribution-snake.svg" alt="Animated Ivory Slate Contribution Graph Snake for Deepaksuiwal — 81 real contributions in the past 12 months" width="100%" />
+</picture>
+</div>
+
+<br />
+
+<div align="center">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/contributions/contribution-divider-static.png" />
+  <img src="assets/contributions/contribution-divider.svg" alt="Steady momentum. Meaningful commits. Continuous growth." width="100%" />
 </picture>
 </div>
 
