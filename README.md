@@ -1,85 +1,321 @@
 <div align="center">
 
-![Deepak Suiwal — Founder & CEO of BizvaAI](assets/deepak-hero.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banners/hero-dark.svg" />
+  <img src="assets/banners/hero-light.svg" alt="Deepak Suiwal — Founder & CEO of BizvaAi" width="100%" />
+</picture>
 
-<br/>
+<br /><br />
 
-[![BizvaAI](https://img.shields.io/badge/BizvaAI-bizvaai.com-FF2E2E?style=for-the-badge)](https://bizvaai.com)
-[![Website](https://img.shields.io/badge/Portfolio-deepaksuiwal.com-121824?style=for-the-badge)](https://deepaksuiwal.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-deepaksuiwal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/deepaksuiwal)
-[![Instagram](https://img.shields.io/badge/Instagram-@deepaksuiwal-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/deepaksuiwal)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/animations/typing-headline-dark.svg" />
+  <img src="assets/animations/typing-headline-light.svg" alt="Founder & CEO at BizvaAi | AI Automation Specialist | No-Code Developer | AI Agent Builder" width="520" />
+</picture>
 
 </div>
 
 ---
 
-### Hi, I'm Deepak Suiwal 👋
+## 👋 About Me
 
-I am the **Founder & CEO of [BizvaAI](https://bizvaai.com)**, based in **Jaipur, India**.
+Hi, I'm **Deepak Suiwal**.
 
-At BizvaAI, we build AI systems that work while business owners focus on their business. I help **small businesses, agencies, real estate businesses, e-commerce brands, solo professionals, and startups** get professional websites paired with AI agents and full website AI automation.
+I'm the **Founder & CEO of [BizvaAi](https://bizvaai.com)**, an AI company based in **Jaipur, Rajasthan, India**, focused on building practical AI agents, intelligent automation systems, and no-code digital solutions.
 
-*Asli* systems over empty hype — I focus on sharing **real AI agent builds, live demos, and practical automation workflows** instead of just theory or prompt tutorials.
+With **2 years of freelance experience**, I focus on helping businesses, startups, and creators simplify complex workflows, automate repetitive tasks, and turn ideas into functional digital products.
 
----
+My approach combines artificial intelligence, no-code development, workflow engineering, and modern digital tools to create practical, scalable solutions for real-world business needs.
 
-### 🛠️ What I Do
-
-My work brings together modern web builds and practical AI automation across **8 core services**:
-
-| # | Service | How It Helps Businesses |
-| :-: | :--- | :--- |
-| **1** | **Premium Website** | Professional, conversion-ready websites built for businesses and solo professionals |
-| **2** | **AI Support Agent** | Customer support agents that answer common questions clearly and consistently |
-| **3** | **AI Sales / Lead Agent** | Lead-handling agents that engage visitors, answer inquiries, and capture details |
-| **4** | **WhatsApp Automation** | Automated WhatsApp messaging workflows for inquiries, updates, and routing |
-| **5** | **Follow-Up Automation** | Structured, automated follow-ups so leads and inquiries do not get missed |
-| **6** | **Review + Repeat-Customer System** | Automated workflows that request customer reviews and encourage repeat business |
-| **7** | **Monthly AI Care + Report** | Ongoing upkeep, updates, and clear monthly reporting for deployed systems |
-| **8** | **AI Voice Agent** | Voice-based AI agents for handling customer calls and routine voice workflows |
-
----
-
-### ⚙️ Tools I Work With
-
-I build primarily through **Vibe Coding**, **No-Code AI Tools**, **No-Code AI Agents**, and **Business Automation**.
-
-**Priority Stack**
-
-![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-
-**Also Building With**
-- **Google Antigravity** — agentic coding and rapid system prototyping
-- **Modern AI Website-Building Tools** — shipping clean, responsive websites through vibe coding and modern AI workflows
-- **No-Code AI Agents & Business Automation** — connecting websites, messaging channels, and internal workflows
-
----
-
-### 🚀 Currently Building
-
-At **[BizvaAI](https://bizvaai.com)**, I am building and documenting practical, demo-first systems:
-
-- **Full Website + AI Automation Packages** — combining a clean website with support, lead, and follow-up workflows in one system
-- **Real AI Agent Demos** — working examples of AI support agents, WhatsApp follow-up flows, and business website templates you can actually see in action
-- **Repeatable Business Workflows** — n8n and Claude-powered automations built for everyday operations across small businesses, agencies, real estate, e-commerce, solo professionals, and startups
-
----
-
-### 📬 Connect With Me
-
-If you are a founder, business owner, or AI builder who likes seeing real working systems, let's connect:
-
-- 🌐 **Company Website:** [bizvaai.com](https://bizvaai.com)
-- 👤 **Personal Website:** [deepaksuiwal.com](https://deepaksuiwal.com)
-- 💼 **LinkedIn:** [linkedin.com/in/deepaksuiwal](https://www.linkedin.com/in/deepaksuiwal)
-- 📸 **Instagram:** [@deepaksuiwal](https://www.instagram.com/deepaksuiwal)
-- 💻 **GitHub:** [github.com/Deepaksuiwal](https://github.com/Deepaksuiwal)
-
----
+My mission is to make AI and automation more accessible, useful, and effective for businesses.
 
 <div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/animations/divider-dark.svg" />
+  <img src="assets/animations/divider-light.svg" alt="" width="100%" />
+</picture>
+</div>
 
-![Deepak Suiwal — BizvaAI Footer](assets/deepak-footer.svg)
+## ⚡ What I Do
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/cards/cap-1-dark.svg" />
+    <img src="assets/cards/cap-1-light.svg" alt="AI Agent Development — Design intelligent AI agents for customer support, research, sales, and business operations." width="405" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/cards/cap-2-dark.svg" />
+    <img src="assets/cards/cap-2-light.svg" alt="Workflow Automation — Build connected workflows that automate repetitive tasks and simplify business processes." width="405" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/cards/cap-3-dark.svg" />
+    <img src="assets/cards/cap-3-light.svg" alt="No-Code Development — Create functional applications, internal tools, and digital products using modern no-code platforms." width="405" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/cards/cap-4-dark.svg" />
+    <img src="assets/cards/cap-4-light.svg" alt="AI Chatbots — Develop intelligent conversational assistants for websites and business communication." width="405" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/cards/cap-5-dark.svg" />
+    <img src="assets/cards/cap-5-light.svg" alt="Business Automation — Connect tools, platforms, and business systems to improve operational efficiency." width="405" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/cards/cap-6-dark.svg" />
+    <img src="assets/cards/cap-6-light.svg" alt="Website Development — Build professional, responsive websites using AI-assisted and modern development tools." width="405" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/cards/cap-7-dark.svg" />
+    <img src="assets/cards/cap-7-light.svg" alt="API & Tool Integration — Connect applications, AI services, webhooks, APIs, and business platforms." width="405" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/cards/cap-8-dark.svg" />
+    <img src="assets/cards/cap-8-light.svg" alt="AI Consulting & Implementation — Help businesses identify practical AI opportunities and implement appropriate automation solutions." width="405" />
+  </picture>
+</p>
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/animations/divider-dark.svg" />
+  <img src="assets/animations/divider-light.svg" alt="" width="100%" />
+</picture>
+</div>
+
+## 🛠️ Tools & Technology Stack
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/icons/stack-ai-dark.svg" />
+    <img src="assets/icons/stack-ai-light.svg" alt="AI & LLM Platforms: OpenAI / ChatGPT, Claude, Google Gemini, Grok" width="405" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/icons/stack-automation-dark.svg" />
+    <img src="assets/icons/stack-automation-light.svg" alt="Workflow Automation: n8n, Make, Zapier" width="405" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/icons/stack-nocode-dark.svg" />
+    <img src="assets/icons/stack-nocode-light.svg" alt="No-Code & Business Tools: Notion, Airtable, Supabase" width="405" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/icons/stack-dev-dark.svg" />
+    <img src="assets/icons/stack-dev-light.svg" alt="AI-Assisted Development: GitHub, Google Antigravity, Cursor, OpenAI Codex, Google AI Studio" width="405" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/icons/stack-integrations-dark.svg" />
+    <img src="assets/icons/stack-integrations-light.svg" alt="Integrations & Web Stack: REST APIs, Webhooks, JSON, TypeScript, HTML / CSS / JS" width="405" />
+  </picture>
+</p>
+
+> **Stack transparency:** Blue-tinted tools (such as `n8n`, `Make`, `Google Gemini`, `Grok`, `GitHub`, `REST APIs`, `Webhooks`, `JSON`, `TypeScript`, and `HTML/CSS/JS`) are directly verifiable in my public repositories; neutral-tinted tools reflect my broader no-code, LLM, and AI-assisted build stack.
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/animations/divider-dark.svg" />
+  <img src="assets/animations/divider-light.svg" alt="" width="100%" />
+</picture>
+</div>
+
+## 🔄 How I Build AI Systems
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/animations/ai-workflow-dark.svg" />
+  <img src="assets/animations/ai-workflow-light.svg" alt="How I Build AI Systems: Business Requirement → Data & Triggers → AI Agent → Automation Workflow → Tool Integration → Business Output" width="100%" />
+</picture>
+</div>
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/animations/divider-dark.svg" />
+  <img src="assets/animations/divider-light.svg" alt="" width="100%" />
+</picture>
+</div>
+
+## 📦 Featured Projects
+
+<p align="center">
+  <a href="https://github.com/Deepaksuiwal/bizvaai-website">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/projects/project-bizvaai-website-dark.svg" />
+      <img src="assets/projects/project-bizvaai-website-light.svg" alt="bizvaai-website — Official BizvaAi company website" width="405" />
+    </picture>
+  </a>
+  <a href="https://github.com/Deepaksuiwal/dpk-assistant">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/projects/project-dpk-assistant-dark.svg" />
+      <img src="assets/projects/project-dpk-assistant-light.svg" alt="dpk-assistant — Knowledge-base grounded AI customer support chatbot" width="405" />
+    </picture>
+  </a>
+  <a href="https://github.com/Deepaksuiwal/n8n-workflows">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/projects/project-n8n-workflows-dark.svg" />
+      <img src="assets/projects/project-n8n-workflows-light.svg" alt="n8n-workflows — Import-ready n8n automation workflows" width="405" />
+    </picture>
+  </a>
+  <a href="https://github.com/Deepaksuiwal/deepaksuiwal-website">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/projects/project-deepaksuiwal-website-dark.svg" />
+      <img src="assets/projects/project-deepaksuiwal-website-light.svg" alt="deepaksuiwal-website — Personal founder website" width="405" />
+    </picture>
+  </a>
+  <a href="https://github.com/Deepaksuiwal/deepak-portfolio-motion">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/projects/project-deepak-portfolio-motion-dark.svg" />
+      <img src="assets/projects/project-deepak-portfolio-motion-light.svg" alt="deepak-portfolio-motion — Interactive motion portfolio" width="405" />
+    </picture>
+  </a>
+  <a href="https://github.com/Deepaksuiwal/ai-tools-for-creators">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/projects/project-ai-tools-for-creators-dark.svg" />
+      <img src="assets/projects/project-ai-tools-for-creators-light.svg" alt="ai-tools-for-creators — Curated AI and automation tools directory" width="405" />
+    </picture>
+  </a>
+</p>
+
+<details>
+<summary>View quick summary & live links for featured repositories</summary>
+
+| Repository | Category | Stack | Status | Link |
+| :--- | :--- | :--- | :--- | :--- |
+| **[bizvaai-website](https://github.com/Deepaksuiwal/bizvaai-website)** | Website | HTML, CSS, JavaScript | Live | [bizvaai.com](https://bizvaai.com) |
+| **[dpk-assistant](https://github.com/Deepaksuiwal/dpk-assistant)** | AI Assistant | TypeScript, React, Vite, Grok / Gemini | Active | [Repository](https://github.com/Deepaksuiwal/dpk-assistant) |
+| **[n8n-workflows](https://github.com/Deepaksuiwal/n8n-workflows)** | Automation | n8n, JSON, Webhooks, REST APIs | Active | [Repository](https://github.com/Deepaksuiwal/n8n-workflows) |
+| **[deepaksuiwal-website](https://github.com/Deepaksuiwal/deepaksuiwal-website)** | Portfolio | HTML, CSS, JavaScript | Live | [deepaksuiwal.com](https://deepaksuiwal.com) |
+| **[deepak-portfolio-motion](https://github.com/Deepaksuiwal/deepak-portfolio-motion)** | Web Demo | HTML, CSS, JavaScript | Active | [Repository](https://github.com/Deepaksuiwal/deepak-portfolio-motion) |
+| **[ai-tools-for-creators](https://github.com/Deepaksuiwal/ai-tools-for-creators)** | Resources | Markdown, AI Tools | Open Source | [Repository](https://github.com/Deepaksuiwal/ai-tools-for-creators) |
+
+</details>
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/animations/divider-dark.svg" />
+  <img src="assets/animations/divider-light.svg" alt="" width="100%" />
+</picture>
+</div>
+
+## 🚀 Currently Building
+
+- **BizvaAi** — Building an AI company focused on practical AI agents, workflow automation, and intelligent business systems.
+- **AI Automation Workflows** — Developing reusable automation workflows for practical business operations.
+- **AI Tools for Creators** — Building and exploring useful AI-powered tools for creators and digital professionals.
+- **Personal Portfolio** — Improving my professional online presence and showcasing real projects and capabilities.
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/animations/divider-dark.svg" />
+  <img src="assets/animations/divider-light.svg" alt="" width="100%" />
+</picture>
+</div>
+
+## 🏢 BizvaAi — Intelligent Automation for Modern Businesses
+
+<div align="center">
+<a href="https://bizvaai.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/branding/bizvaai-banner-dark.svg" />
+    <img src="assets/branding/bizvaai-banner-light.svg" alt="BizvaAi — Intelligent Automation for Modern Businesses" width="100%" />
+  </picture>
+</a>
+</div>
+
+**BizvaAi** is an AI company focused on building intelligent AI agents, automated workflows, and practical no-code solutions that help businesses simplify operations and work more efficiently.
+
+- 🌐 **Website:** [bizvaai.com](https://bizvaai.com)
+- ✉️ **Business Inquiries:** [info@bizvaai.com](mailto:info@bizvaai.com)
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/animations/divider-dark.svg" />
+  <img src="assets/animations/divider-light.svg" alt="" width="100%" />
+</picture>
+</div>
+
+## 💼 Professional Experience
+
+| Role | Organization / Scope | Duration | Focus Areas |
+| :--- | :--- | :--- | :--- |
+| **Founder & CEO** | **[BizvaAi](https://bizvaai.com)** *(AI Company)* | Present | AI product development, business automation solutions, AI agent development, company strategy, technology implementation |
+| **AI Automation & No-Code Developer** | **Freelance** | 2 Years | Workflow automation, AI-powered digital solutions, no-code tools, website development, AI integrations, practical business automation |
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/animations/divider-dark.svg" />
+  <img src="assets/animations/divider-light.svg" alt="" width="100%" />
+</picture>
+</div>
+
+## 📊 GitHub Statistics & Activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/statistics/stats-overview-dark.svg" />
+    <img src="assets/statistics/stats-overview-light.svg" alt="GitHub Stats Overview for Deepaksuiwal" width="405" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/statistics/top-languages-dark.svg" />
+    <img src="assets/statistics/top-languages-light.svg" alt="Top Programming Languages for Deepaksuiwal" width="405" />
+  </picture>
+</p>
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/statistics/activity-calendar-dark.svg" />
+  <img src="assets/statistics/activity-calendar-light.svg" alt="Live Contribution Activity Heatmap for Deepaksuiwal" width="100%" />
+</picture>
+</div>
+
+<br />
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/animations/snake-dark.svg" />
+  <img src="assets/animations/snake-light.svg" alt="Animated GitHub Contribution Snake for Deepaksuiwal" width="100%" />
+</picture>
+</div>
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/animations/divider-dark.svg" />
+  <img src="assets/animations/divider-light.svg" alt="" width="100%" />
+</picture>
+</div>
+
+## 🤝 Connect With Me
+
+### Let's Build Something Intelligent Together.
+
+I'm open to meaningful AI projects, freelance opportunities, professional collaborations, and business discussions.
+
+<p align="center">
+  <a href="https://bizvaai.com">
+    <img src="https://img.shields.io/badge/BizvaAi-bizvaai.com-2563EB?style=for-the-badge" alt="BizvaAi Website" />
+  </a>
+  <a href="https://deepaksuiwal.com">
+    <img src="https://img.shields.io/badge/Portfolio-deepaksuiwal.com-0F172A?style=for-the-badge" alt="Personal Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/deepaksuiwal/">
+    <img src="https://img.shields.io/badge/LinkedIn-deepaksuiwal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/Deepaksuiwal">
+    <img src="https://img.shields.io/badge/GitHub-Deepaksuiwal-1E293B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.instagram.com/deepaksuiwal">
+    <img src="https://img.shields.io/badge/Instagram-@deepaksuiwal-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="https://x.com/thedeepaksuiwal">
+    <img src="https://img.shields.io/badge/X-@thedeepaksuiwal-0F172A?style=for-the-badge&logo=x&logoColor=white" alt="X" />
+  </a>
+  <a href="mailto:contact@deepaksuiwal.com">
+    <img src="https://img.shields.io/badge/Email-contact%40deepaksuiwal.com-1D4ED8?style=for-the-badge&logo=gmail&logoColor=white" alt="Personal Email" />
+  </a>
+  <a href="mailto:info@bizvaai.com">
+    <img src="https://img.shields.io/badge/Business-info%40bizvaai.com-16A34A?style=for-the-badge&logo=gmail&logoColor=white" alt="Business Email" />
+  </a>
+</p>
+
+<br />
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banners/footer-dark.svg" />
+  <img src="assets/banners/footer-light.svg" alt="Build Smart. Automate Better. Create Real Impact. — Deepak Suiwal | Founder & CEO, BizvaAi" width="100%" />
+</picture>
 </div>
