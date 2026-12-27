@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="248" viewBox="0 0 600 248" role="img" aria-label="Company Mission: Making artificial intelligence practical, accessible, and valuable for businesses.">
+  <defs>
+    <linearGradient id="m_line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0"/><stop offset="50%" stop-color="#2563EB" stop-opacity="0.95"/><stop offset="100%" stop-color="#2563EB" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="m_clip"><rect x="28" y="212" width="544" height="3" rx="1.5"/></clipPath>
+    <filter id="m_sh" x="-8%" y="-8%" width="116%" height="120%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0F172A" flood-opacity="0.045"/></filter>
+  </defs>
+  <rect x="2" y="2" width="596" height="244" rx="16" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.5" filter="url(#m_sh)"/>
+  <rect x="28" y="24" width="44" height="44" rx="12" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1"/>
+  <g transform="translate(50, 46)"><path d="M0 -10l2.2 5.8L8 -2l-5.8 2.2L0 6l-2.2-5.8L-8 -2l5.8-2.2z" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.6" stroke-linejoin="round"/><circle cx="6.5" cy="6.5" r="2" fill="#2563EB"/></g>
+  <rect x="86" y="34" width="152" height="24" rx="12" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1"/>
+  <text x="162" y="50" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#2563EB">COMPANY MISSION</text>
+  <text x="28" y="110" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#0F172A" letter-spacing="-0.3">Making artificial intelligence</text>
+  <text x="28" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#2563EB" letter-spacing="-0.3">practical, accessible, and valuable</text>
+  <text x="28" y="170" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#0F172A" letter-spacing="-0.3">for businesses.</text>
+  <rect x="28" y="212" width="544" height="2.5" rx="1.25" fill="#BFDBFE"/>
+  <g clip-path="url(#m_clip)"><rect x="-140" y="211.5" width="180" height="3.5" rx="1.75" fill="url(#m_line)"><animate attributeName="x" values="-140;540" dur="8.5s" repeatCount="indefinite"/></rect></g>
+</svg>

@@ -487,21 +487,123 @@ Curated directory documenting verified AI voice, video, automation, and analytic
 </picture>
 </div>
 
-## 🏢 BizvaAi — Intelligent Automation for Modern Businesses
+<div align="center">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/bizvaai/animations/company-header-static.png" />
+  <img src="assets/bizvaai/animations/company-header.svg" alt="07 / COMPANY SPOTLIGHT — BizvaAi: Artificial Intelligence Company" width="100%" />
+</picture>
+</div>
+
+<br />
 
 <div align="center">
 <a href="https://bizvaai.com">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/branding/bizvaai-banner-dark.svg" />
-    <img src="assets/branding/bizvaai-banner-light.svg" alt="BizvaAi — Intelligent Automation for Modern Businesses" width="100%" />
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/bizvaai/banners/company-hero.png" />
+    <img src="assets/bizvaai/banners/company-hero-animated.svg" alt="BizvaAi — Intelligent Automation for Modern Businesses. Building practical AI agents, connected automation systems, and no-code digital solutions." width="100%" />
   </picture>
 </a>
 </div>
 
-**BizvaAi** is an AI company focused on building intelligent AI agents, automated workflows, and practical no-code solutions that help businesses simplify operations and work more efficiently.
+<br />
 
-- 🌐 **Website:** [bizvaai.com](https://bizvaai.com)
-- ✉️ **Business Inquiries:** [info@bizvaai.com](mailto:info@bizvaai.com)
+**BizvaAi** is an **AI company** focused on building practical artificial intelligence solutions, intelligent automation systems, and no-code digital experiences. Our focus is to help businesses simplify complex operations, connect their digital tools, automate repetitive processes, and explore practical opportunities through artificial intelligence.
+
+By combining AI agents, workflow engineering, modern no-code platforms, and intelligent integrations, **BizvaAi** aims to make advanced technology more accessible and useful for businesses.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/bizvaai/capabilities/company-mission-static.png" />
+    <img src="assets/bizvaai/capabilities/company-mission-card.svg" alt="Company Mission: Making artificial intelligence practical, accessible, and valuable for businesses." width="405" />
+  </picture>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/bizvaai/capabilities/company-vision-static.png" />
+    <img src="assets/bizvaai/capabilities/company-vision-card.svg" alt="Company Vision (Aspirational): To build intelligent digital systems that help businesses work smarter, adapt faster, and create meaningful value through AI and automation." width="405" />
+  </picture>
+</p>
+
+<br />
+
+### Core Company Capabilities
+
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/bizvaai/capabilities/capability-01-ai-agents-static.png" />
+    <img src="assets/bizvaai/capabilities/capability-01-ai-agents.svg" alt="Card 01 — AI Agent Development: Intelligent AI agents designed for business communication, customer support, research, and operational workflows." width="405" />
+  </picture>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/bizvaai/capabilities/capability-02-workflow-automation-static.png" />
+    <img src="assets/bizvaai/capabilities/capability-02-workflow-automation.svg" alt="Card 02 — Workflow Automation: Connected automation systems that simplify repetitive tasks and business processes." width="405" />
+  </picture>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/bizvaai/capabilities/capability-03-business-automation-static.png" />
+    <img src="assets/bizvaai/capabilities/capability-03-business-automation.svg" alt="Card 03 — Business Automation: Practical technology solutions for improving business operations and connecting digital systems." width="405" />
+  </picture>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/bizvaai/capabilities/capability-04-nocode-solutions-static.png" />
+    <img src="assets/bizvaai/capabilities/capability-04-nocode-solutions.svg" alt="Card 04 — No-Code Solutions: Functional digital products, internal tools, and applications built using modern no-code platforms." width="405" />
+  </picture>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/bizvaai/capabilities/capability-05-ai-websites-static.png" />
+    <img src="assets/bizvaai/capabilities/capability-05-ai-websites.svg" alt="Card 05 — AI-Powered Websites: Modern websites and digital experiences enhanced through appropriate AI integrations." width="405" />
+  </picture>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/bizvaai/capabilities/capability-06-integrations-static.png" />
+    <img src="assets/bizvaai/capabilities/capability-06-integrations.svg" alt="Card 06 — Intelligent Integrations: Connected applications, APIs, webhooks, AI services, and business tools." width="405" />
+  </picture>
+</p>
+
+<br />
+
+### BizvaAi Technology Ecosystem
+
+<div align="center">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/bizvaai/ecosystem/company-ecosystem-static.png" />
+  <img src="assets/bizvaai/ecosystem/company-ecosystem-animated.svg" alt="BizvaAi Technology Ecosystem: Central BizvaAi AI Company node connected to AI Agents, Workflow Automation, No-Code Development, Business Systems, AI-Powered Websites, and API &amp; Tool Integrations." width="640" />
+</picture>
+</div>
+
+<br />
+
+### Official Company Website Showcase
+
+<div align="center">
+<a href="https://bizvaai.com">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/bizvaai/website/website-preview-static.png" />
+    <img src="assets/bizvaai/website/website-preview.gif" alt="Live preview of the official BizvaAi website (https://bizvaai.com) across desktop and mobile viewports" width="760" />
+  </picture>
+</a>
+</div>
+
+<br />
+
+> **Let's Build Something Intelligent Together.**  
+> Explore practical AI solutions, intelligent automation systems, and new collaboration opportunities with **BizvaAi**.
+>
+> 🌐 **[Visit Company Website (bizvaai.com)](https://bizvaai.com)** &nbsp;·&nbsp; ✉️ **[Contact BizvaAi (`info@bizvaai.com`)](mailto:info@bizvaai.com)** &nbsp;·&nbsp; 💻 **[View Company Repository (`bizvaai-website`)](https://github.com/Deepaksuiwal/bizvaai-website)**
+
+<details>
+<summary>View BizvaAi company overview, mission, vision &amp; capability details</summary>
+
+- **Company Identity:** **BizvaAi** — Artificial Intelligence Company founded by **Deepak Suiwal**
+- **Company Mission:** Making artificial intelligence practical, accessible, and valuable for businesses.
+- **Company Vision *(Aspirational)*:** To build intelligent digital systems that help businesses work smarter, adapt faster, and create meaningful value through AI and automation.
+- **Verified Focus Areas:** AI Agent Development · Workflow Automation · Business Automation · No-Code Solutions · AI-Powered Websites · Intelligent Integrations
+- **Verified Channels:** [https://bizvaai.com](https://bizvaai.com) · [info@bizvaai.com](mailto:info@bizvaai.com) · [Deepaksuiwal/bizvaai-website](https://github.com/Deepaksuiwal/bizvaai-website)
+
+</details>
+
+<br />
+
+<div align="center">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/bizvaai/animations/company-divider-static.png" />
+  <img src="assets/bizvaai/animations/company-divider.svg" alt="Intelligence. Automation. Innovation. — BizvaAi" width="100%" />
+</picture>
+</div>
+
 
 <div align="center">
 <picture>

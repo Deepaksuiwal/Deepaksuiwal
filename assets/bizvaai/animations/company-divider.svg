@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="82" viewBox="0 0 860 82" role="img" aria-label="Intelligence. Automation. Innovation. — BizvaAi AI Company">
+  <defs>
+    <linearGradient id="bizFoot_g" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#2563EB" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="bizFoot_c"><rect x="210" y="15" width="440" height="2.5" rx="1.25"/></clipPath>
+  </defs>
+  <rect x="1" y="1" width="858" height="80" rx="14" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.3"/>
+  <rect x="210" y="15" width="440" height="2.5" rx="1.25" fill="#E2E8F0"/>
+  <g clip-path="url(#bizFoot_c)">
+    <rect x="50" y="14.5" width="170" height="3.5" rx="1.75" fill="url(#bizFoot_g)">
+      <animate attributeName="x" values="50;640" dur="8.5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <text x="430" y="47" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="700" fill="#0F172A" letter-spacing="-0.2">Intelligence. <tspan fill="#2563EB">Automation.</tspan> Innovation.</text>
+  <text x="430" y="67" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#64748B" letter-spacing="0.5">BizvaAi — Artificial Intelligence Company · bizvaai.com</text>
+</svg>
