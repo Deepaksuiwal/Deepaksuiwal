@@ -8,8 +8,8 @@
 <br /><br />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/animations/typing-headline-dark.svg" />
-  <img src="assets/animations/typing-headline-light.svg" alt="Founder & CEO at BizvaAi | AI Automation Specialist | No-Code Developer | AI Agent Builder" width="520" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/animations/headline-static.png" />
+  <img src="assets/animations/headline-typing.gif" alt="FOUNDER · BUILDER · INNOVATOR — Founder &amp; CEO — BizvaAi | AI Automation Specialist | AI Agent Builder | No-Code Developer | Workflow Automation Developer | Digital Product Builder — AI Agents · Automation · No-Code Development" width="100%" />
 </picture>
 
 </div>
