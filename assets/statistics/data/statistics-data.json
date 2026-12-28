@@ -1,58 +1,58 @@
 {
   "username": "Deepaksuiwal",
-  "syncedDate": "2026-12-27",
+  "syncedDate": "2026-12-28",
   "sinceLabel": "NOV 2026",
   "publicRepos": 10,
   "totalStars": 0,
   "totalForks": 0,
   "followers": 0,
   "following": 0,
-  "totalContributions": 82,
-  "commitsYear": 64,
-  "pullRequestsYear": 7,
+  "totalContributions": 96,
+  "commitsYear": 76,
+  "pullRequestsYear": 9,
   "issuesYear": 0,
   "currentStreak": 2,
   "longestStreak": 3,
   "activeDays": 13,
   "maxDay": {
-    "contributionCount": 20,
+    "contributionCount": 34,
     "date": "2026-12-27"
   },
   "languages": [
     {
       "name": "HTML",
-      "bytes": 1803173,
-      "pct": 77.87950522969227,
+      "bytes": 1941527,
+      "pct": 78.3760577492114,
       "color": "#E34C26"
+    },
+    {
+      "name": "JavaScript",
+      "bytes": 214203,
+      "pct": 8.647001405622651,
+      "color": "#EAB308"
     },
     {
       "name": "TypeScript",
       "bytes": 209768,
-      "pct": 9.059933823888272,
+      "pct": 8.467968193044227,
       "color": "#3178C6"
     },
     {
-      "name": "JavaScript",
-      "bytes": 179505,
-      "pct": 7.752867077233249,
-      "color": "#EAB308"
-    },
-    {
       "name": "Python",
-      "bytes": 105576,
-      "pct": 4.559854569766734,
+      "bytes": 94381,
+      "pct": 3.809996310341459,
       "color": "#3572A5"
     },
     {
       "name": "CSS",
       "bytes": 17124,
-      "pct": 0.739589960338387,
+      "pct": 0.6912660050040489,
       "color": "#563D7C"
     },
     {
       "name": "Shell",
       "bytes": 191,
-      "pct": 0.008249339081092731,
+      "pct": 0.007710336776207273,
       "color": "#475569"
     }
   ],
@@ -61,8 +61,15 @@
       "name": "Deepaksuiwal",
       "stars": 0,
       "forks": 0,
-      "pushedAt": "2026-12-27T14:43:38Z",
-      "primaryLanguage": "Python"
+      "pushedAt": "2026-12-28T10:04:17Z",
+      "primaryLanguage": "JavaScript"
+    },
+    {
+      "name": "bizvaai-website",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-27T15:47:29Z",
+      "primaryLanguage": "HTML"
     },
     {
       "name": "ai-tools-for-creators",
@@ -91,54 +98,47 @@
       "forks": 0,
       "pushedAt": "2026-12-27T04:15:50Z",
       "primaryLanguage": "TypeScript"
-    },
-    {
-      "name": "deepaksuiwal-website",
-      "stars": 0,
-      "forks": 0,
-      "pushedAt": "2026-12-27T04:15:45Z",
-      "primaryLanguage": "HTML"
     }
   ],
   "recentEvents": [
     {
       "action": "Push",
       "repo": "Deepaksuiwal",
-      "date": "2026-12-26"
+      "date": "2026-12-27"
     },
     {
       "action": "Created",
-      "repo": "deepak-portfolio-motion",
-      "date": "2026-12-27"
-    },
-    {
-      "action": "Pull Request",
-      "repo": "Deepaksuiwal",
-      "date": "2026-12-27"
-    },
-    {
-      "action": "Pull Request",
-      "repo": "ai-tools-for-creators",
-      "date": "2026-12-27"
-    },
-    {
-      "action": "Pull Request",
-      "repo": "deepak-portfolio-motion",
-      "date": "2026-12-27"
-    },
-    {
-      "action": "Pull Request",
       "repo": "n8n-workflows",
       "date": "2026-12-27"
     },
     {
-      "action": "Pull Request",
+      "action": "Push",
+      "repo": "ai-tools-for-creators",
+      "date": "2026-12-27"
+    },
+    {
+      "action": "Push",
+      "repo": "n8n-workflows",
+      "date": "2026-12-27"
+    },
+    {
+      "action": "Push",
+      "repo": "bizvaai-website",
+      "date": "2026-12-27"
+    },
+    {
+      "action": "Created",
       "repo": "dpk-assistant",
       "date": "2026-12-27"
     },
     {
-      "action": "Pull Request",
+      "action": "Created",
       "repo": "deepaksuiwal-website",
+      "date": "2026-12-27"
+    },
+    {
+      "action": "Pull Request",
+      "repo": "bizvaai-website",
       "date": "2026-12-27"
     }
   ],
@@ -193,7 +193,7 @@
     },
     {
       "month": "2026-12",
-      "count": 68
+      "count": 82
     }
   ],
   "weeks": [
@@ -1864,8 +1864,12 @@
     {
       "contributionDays": [
         {
-          "contributionCount": 20,
+          "contributionCount": 34,
           "date": "2026-12-27"
+        },
+        {
+          "contributionCount": 0,
+          "date": "2026-12-28"
         }
       ]
     }
