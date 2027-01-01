@@ -5,7 +5,7 @@
   <text x="68" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="800" fill="#0F172A">Contribution Streaks</text>
   <text x="68" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#64748B">CADENCE &amp; PEAK OUTPUT</text>
   <rect x="304" y="22" width="96" height="22" rx="11" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1"/>
-  <text x="352" y="37" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#2563EB">SYNC 2026-12-31</text>
+  <text x="352" y="37" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#2563EB">SYNC 2027-01-01</text>
 
   <!-- Ring gauge on left -->
   <rect x="20" y="76" width="184" height="114" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.1"/>
